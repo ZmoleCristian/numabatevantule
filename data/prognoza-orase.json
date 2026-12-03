@@ -8,24 +8,15 @@
         "@attributes": {
           "nume": "Arad"
         },
-        "DataPrognozei": "2026-12-01",
+        "DataPrognozei": "2026-12-02",
         "prognoza": [
-          {
-            "@attributes": {
-              "data": "2026-12-02"
-            },
-            "fenomen_descriere": "Variabil / temporar noros",
-            "fenomen_simbol": "1400",
-            "temp_max": "2",
-            "temp_min": "-7"
-          },
           {
             "@attributes": {
               "data": "2026-12-03"
             },
             "fenomen_descriere": "Variabil / temporar noros",
             "fenomen_simbol": "1400",
-            "temp_max": "2",
+            "temp_max": "1",
             "temp_min": "-7"
           },
           {
@@ -34,17 +25,17 @@
             },
             "fenomen_descriere": "Noros",
             "fenomen_simbol": "3700",
-            "temp_max": "3",
-            "temp_min": "-5"
+            "temp_max": "2",
+            "temp_min": "-6"
           },
           {
             "@attributes": {
               "data": "2026-12-05"
             },
-            "fenomen_descriere": "Noros",
-            "fenomen_simbol": "3700",
-            "temp_max": "1",
-            "temp_min": "-3"
+            "fenomen_descriere": "Variabil / temporar noros",
+            "fenomen_simbol": "1400",
+            "temp_max": "3",
+            "temp_min": "-4"
           },
           {
             "@attributes": {
@@ -52,8 +43,17 @@
             },
             "fenomen_descriere": "Variabil / temporar noros",
             "fenomen_simbol": "1400",
-            "temp_max": "2",
-            "temp_min": "-4"
+            "temp_max": "0",
+            "temp_min": "-5"
+          },
+          {
+            "@attributes": {
+              "data": "2026-12-07"
+            },
+            "fenomen_descriere": "Variabil / temporar noros",
+            "fenomen_simbol": "1400",
+            "temp_max": "0",
+            "temp_min": "-6"
           }
         ]
       },
@@ -61,17 +61,8 @@
         "@attributes": {
           "nume": "Botosani"
         },
-        "DataPrognozei": "2026-12-01",
+        "DataPrognozei": "2026-12-02",
         "prognoza": [
-          {
-            "@attributes": {
-              "data": "2026-12-02"
-            },
-            "fenomen_descriere": "Variabil / temporar noros",
-            "fenomen_simbol": "1400",
-            "temp_max": "-4",
-            "temp_min": "-16"
-          },
           {
             "@attributes": {
               "data": "2026-12-03"
@@ -79,23 +70,23 @@
             "fenomen_descriere": "Variabil / temporar noros",
             "fenomen_simbol": "1400",
             "temp_max": "0",
-            "temp_min": "-16"
+            "temp_min": "-12"
           },
           {
             "@attributes": {
               "data": "2026-12-04"
             },
-            "fenomen_descriere": "Noros cu lapovita",
-            "fenomen_simbol": "3768",
-            "temp_max": "2",
-            "temp_min": "-2"
+            "fenomen_descriere": "Noros",
+            "fenomen_simbol": "3700",
+            "temp_max": "3",
+            "temp_min": "-1"
           },
           {
             "@attributes": {
               "data": "2026-12-05"
             },
-            "fenomen_descriere": "Noros cu ninsoare moderata",
-            "fenomen_simbol": "3772",
+            "fenomen_descriere": "Noros cu ninsoare",
+            "fenomen_simbol": "3770",
             "temp_max": "0",
             "temp_min": "-1"
           },
@@ -103,10 +94,19 @@
             "@attributes": {
               "data": "2026-12-06"
             },
-            "fenomen_descriere": "Noros cu ninsoare moderata",
-            "fenomen_simbol": "3772",
-            "temp_max": "-4",
-            "temp_min": "-5"
+            "fenomen_descriere": "Noros cu ninsoare",
+            "fenomen_simbol": "3770",
+            "temp_max": "-1",
+            "temp_min": "-3"
+          },
+          {
+            "@attributes": {
+              "data": "2026-12-07"
+            },
+            "fenomen_descriere": "Noros",
+            "fenomen_simbol": "3700",
+            "temp_max": "-1",
+            "temp_min": "-6"
           }
         ]
       },
@@ -114,20 +114,20 @@
         "@attributes": {
           "nume": "Bucuresti"
         },
-        "DataPrognozei": "2026-12-01",
+        "DataPrognozei": "2026-12-02",
         "prognoza": [
           {
             "@attributes": {
-              "data": "2026-12-02"
+              "data": "2026-12-03"
             },
             "fenomen_descriere": "Variabil / temporar noros",
             "fenomen_simbol": "1400",
-            "temp_max": "3",
-            "temp_min": "-6"
+            "temp_max": "4",
+            "temp_min": "-7"
           },
           {
             "@attributes": {
-              "data": "2026-12-03"
+              "data": "2026-12-04"
             },
             "fenomen_descriere": "Variabil / temporar noros",
             "fenomen_simbol": "1400",
@@ -136,7 +136,95 @@
           },
           {
             "@attributes": {
+              "data": "2026-12-05"
+            },
+            "fenomen_descriere": "Variabil / temporar noros",
+            "fenomen_simbol": "1400",
+            "temp_max": "3",
+            "temp_min": "-4"
+          },
+          {
+            "@attributes": {
+              "data": "2026-12-06"
+            },
+            "fenomen_descriere": "Noros cu ninsoare",
+            "fenomen_simbol": "3770",
+            "temp_max": "1",
+            "temp_min": "-3"
+          },
+          {
+            "@attributes": {
+              "data": "2026-12-07"
+            },
+            "fenomen_descriere": "Noros cu ninsoare",
+            "fenomen_simbol": "3770",
+            "temp_max": "-1",
+            "temp_min": "-4"
+          }
+        ]
+      },
+      {
+        "@attributes": {
+          "nume": "Cluj-Napoca"
+        },
+        "DataPrognozei": "2026-12-02",
+        "prognoza": [
+          {
+            "@attributes": {
+              "data": "2026-12-03"
+            },
+            "fenomen_descriere": "Variabil / temporar noros",
+            "fenomen_simbol": "1400",
+            "temp_max": "3",
+            "temp_min": "-9"
+          },
+          {
+            "@attributes": {
               "data": "2026-12-04"
+            },
+            "fenomen_descriere": "Variabil / temporar noros",
+            "fenomen_simbol": "1400",
+            "temp_max": "3",
+            "temp_min": "-3"
+          },
+          {
+            "@attributes": {
+              "data": "2026-12-05"
+            },
+            "fenomen_descriere": "Variabil / temporar noros",
+            "fenomen_simbol": "1400",
+            "temp_max": "2",
+            "temp_min": "-4"
+          },
+          {
+            "@attributes": {
+              "data": "2026-12-06"
+            },
+            "fenomen_descriere": "Variabil / temporar noros",
+            "fenomen_simbol": "1400",
+            "temp_max": "0",
+            "temp_min": "-6"
+          },
+          {
+            "@attributes": {
+              "data": "2026-12-07"
+            },
+            "fenomen_descriere": "Variabil / temporar noros",
+            "fenomen_simbol": "1400",
+            "temp_max": "0",
+            "temp_min": "-8"
+          }
+        ]
+      },
+      {
+        "@attributes": {
+          "nume": "Constanta"
+        },
+        "DataPrognozei": "2026-12-02",
+        "prognoza": [
+          {
+            "@attributes": {
+              "data": "2026-12-03"
             },
             "fenomen_descriere": "Variabil / temporar noros",
             "fenomen_simbol": "1400",
@@ -145,65 +233,21 @@
           },
           {
             "@attributes": {
-              "data": "2026-12-05"
-            },
-            "fenomen_descriere": "Noros cu ninsoare",
-            "fenomen_simbol": "3770",
-            "temp_max": "3",
-            "temp_min": "-3"
-          },
-          {
-            "@attributes": {
-              "data": "2026-12-06"
-            },
-            "fenomen_descriere": "Noros",
-            "fenomen_simbol": "3700",
-            "temp_max": "0",
-            "temp_min": "-2"
-          }
-        ]
-      },
-      {
-        "@attributes": {
-          "nume": "Cluj-Napoca"
-        },
-        "DataPrognozei": "2026-12-01",
-        "prognoza": [
-          {
-            "@attributes": {
-              "data": "2026-12-02"
-            },
-            "fenomen_descriere": "Variabil / temporar noros",
-            "fenomen_simbol": "1400",
-            "temp_max": "3",
-            "temp_min": "-11"
-          },
-          {
-            "@attributes": {
-              "data": "2026-12-03"
-            },
-            "fenomen_descriere": "Variabil / temporar noros",
-            "fenomen_simbol": "1400",
-            "temp_max": "3",
-            "temp_min": "-11"
-          },
-          {
-            "@attributes": {
               "data": "2026-12-04"
             },
             "fenomen_descriere": "Noros",
             "fenomen_simbol": "3700",
-            "temp_max": "3",
-            "temp_min": "-3"
+            "temp_max": "4",
+            "temp_min": "-2"
           },
           {
             "@attributes": {
               "data": "2026-12-05"
             },
-            "fenomen_descriere": "Noros cu ninsoare",
-            "fenomen_simbol": "3770",
-            "temp_max": "0",
-            "temp_min": "-3"
+            "fenomen_descriere": "Noros",
+            "fenomen_simbol": "3700",
+            "temp_max": "2",
+            "temp_min": "-1"
           },
           {
             "@attributes": {
@@ -211,61 +255,17 @@
             },
             "fenomen_descriere": "Noros",
             "fenomen_simbol": "3700",
-            "temp_max": "0",
-            "temp_min": "-5"
-          }
-        ]
-      },
-      {
-        "@attributes": {
-          "nume": "Constanta"
-        },
-        "DataPrognozei": "2026-12-01",
-        "prognoza": [
-          {
-            "@attributes": {
-              "data": "2026-12-02"
-            },
-            "fenomen_descriere": "Variabil / temporar noros",
-            "fenomen_simbol": "1400",
             "temp_max": "1",
-            "temp_min": "-3"
+            "temp_min": "-1"
           },
           {
             "@attributes": {
-              "data": "2026-12-03"
+              "data": "2026-12-07"
             },
             "fenomen_descriere": "Variabil / temporar noros",
             "fenomen_simbol": "1400",
-            "temp_max": "4",
+            "temp_max": "0",
             "temp_min": "-4"
-          },
-          {
-            "@attributes": {
-              "data": "2026-12-04"
-            },
-            "fenomen_descriere": "Noros",
-            "fenomen_simbol": "3700",
-            "temp_max": "4",
-            "temp_min": "-1"
-          },
-          {
-            "@attributes": {
-              "data": "2026-12-05"
-            },
-            "fenomen_descriere": "Noros cu ninsoare",
-            "fenomen_simbol": "3770",
-            "temp_max": "4",
-            "temp_min": "-1"
-          },
-          {
-            "@attributes": {
-              "data": "2026-12-06"
-            },
-            "fenomen_descriere": "Noros cu ninsoare moderata",
-            "fenomen_simbol": "3772",
-            "temp_max": "-1",
-            "temp_min": "-2"
           }
         ]
       },
@@ -273,17 +273,8 @@
         "@attributes": {
           "nume": "Craiova"
         },
-        "DataPrognozei": "2026-12-01",
+        "DataPrognozei": "2026-12-02",
         "prognoza": [
-          {
-            "@attributes": {
-              "data": "2026-12-02"
-            },
-            "fenomen_descriere": "Variabil / temporar noros",
-            "fenomen_simbol": "1400",
-            "temp_max": "-2",
-            "temp_min": "-9"
-          },
           {
             "@attributes": {
               "data": "2026-12-03"
@@ -292,6 +283,59 @@
             "fenomen_simbol": "1400",
             "temp_max": "2",
             "temp_min": "-9"
+          },
+          {
+            "@attributes": {
+              "data": "2026-12-04"
+            },
+            "fenomen_descriere": "Variabil / temporar noros",
+            "fenomen_simbol": "1400",
+            "temp_max": "4",
+            "temp_min": "-7"
+          },
+          {
+            "@attributes": {
+              "data": "2026-12-05"
+            },
+            "fenomen_descriere": "Variabil / temporar noros",
+            "fenomen_simbol": "1400",
+            "temp_max": "2",
+            "temp_min": "-5"
+          },
+          {
+            "@attributes": {
+              "data": "2026-12-06"
+            },
+            "fenomen_descriere": "Variabil / temporar noros",
+            "fenomen_simbol": "1400",
+            "temp_max": "1",
+            "temp_min": "-6"
+          },
+          {
+            "@attributes": {
+              "data": "2026-12-07"
+            },
+            "fenomen_descriere": "Noros",
+            "fenomen_simbol": "3700",
+            "temp_max": "0",
+            "temp_min": "-7"
+          }
+        ]
+      },
+      {
+        "@attributes": {
+          "nume": "Iasi"
+        },
+        "DataPrognozei": "2026-12-02",
+        "prognoza": [
+          {
+            "@attributes": {
+              "data": "2026-12-03"
+            },
+            "fenomen_descriere": "Variabil / temporar noros",
+            "fenomen_simbol": "1400",
+            "temp_max": "1",
+            "temp_min": "-10"
           },
           {
             "@attributes": {
@@ -300,16 +344,16 @@
             "fenomen_descriere": "Noros",
             "fenomen_simbol": "3700",
             "temp_max": "4",
-            "temp_min": "-6"
+            "temp_min": "-1"
           },
           {
             "@attributes": {
               "data": "2026-12-05"
             },
-            "fenomen_descriere": "Noros",
-            "fenomen_simbol": "3700",
+            "fenomen_descriere": "Noros cu ninsoare",
+            "fenomen_simbol": "3770",
             "temp_max": "1",
-            "temp_min": "-4"
+            "temp_min": "-1"
           },
           {
             "@attributes": {
@@ -317,60 +361,16 @@
             },
             "fenomen_descriere": "Noros cu ninsoare",
             "fenomen_simbol": "3770",
-            "temp_max": "-1",
-            "temp_min": "-3"
-          }
-        ]
-      },
-      {
-        "@attributes": {
-          "nume": "Iasi"
-        },
-        "DataPrognozei": "2026-12-01",
-        "prognoza": [
-          {
-            "@attributes": {
-              "data": "2026-12-02"
-            },
-            "fenomen_descriere": "Variabil / temporar noros",
-            "fenomen_simbol": "1400",
-            "temp_max": "-1",
-            "temp_min": "-13"
-          },
-          {
-            "@attributes": {
-              "data": "2026-12-03"
-            },
-            "fenomen_descriere": "Variabil / temporar noros",
-            "fenomen_simbol": "1400",
-            "temp_max": "1",
-            "temp_min": "-12"
-          },
-          {
-            "@attributes": {
-              "data": "2026-12-04"
-            },
-            "fenomen_descriere": "Noros cu lapovita",
-            "fenomen_simbol": "3768",
-            "temp_max": "2",
+            "temp_max": "-2",
             "temp_min": "-2"
           },
           {
             "@attributes": {
-              "data": "2026-12-05"
+              "data": "2026-12-07"
             },
-            "fenomen_descriere": "Noros cu ninsoare moderata",
-            "fenomen_simbol": "3772",
-            "temp_max": "2",
-            "temp_min": "-1"
-          },
-          {
-            "@attributes": {
-              "data": "2026-12-06"
-            },
-            "fenomen_descriere": "Noros cu ninsoare moderata",
-            "fenomen_simbol": "3772",
-            "temp_max": "-4",
+            "fenomen_descriere": "Noros",
+            "fenomen_simbol": "3700",
+            "temp_max": "-1",
             "temp_min": "-6"
           }
         ]
@@ -379,25 +379,16 @@
         "@attributes": {
           "nume": "Rm. Valcea"
         },
-        "DataPrognozei": "2026-12-01",
+        "DataPrognozei": "2026-12-02",
         "prognoza": [
-          {
-            "@attributes": {
-              "data": "2026-12-02"
-            },
-            "fenomen_descriere": "Variabil / temporar noros",
-            "fenomen_simbol": "1400",
-            "temp_max": "6",
-            "temp_min": "-8"
-          },
           {
             "@attributes": {
               "data": "2026-12-03"
             },
             "fenomen_descriere": "Variabil / temporar noros",
             "fenomen_simbol": "1400",
-            "temp_max": "9",
-            "temp_min": "-6"
+            "temp_max": "8",
+            "temp_min": "-7"
           },
           {
             "@attributes": {
@@ -406,25 +397,34 @@
             "fenomen_descriere": "Variabil / temporar noros",
             "fenomen_simbol": "1400",
             "temp_max": "9",
-            "temp_min": "-4"
+            "temp_min": "-5"
           },
           {
             "@attributes": {
               "data": "2026-12-05"
             },
-            "fenomen_descriere": "Noros",
-            "fenomen_simbol": "3700",
-            "temp_max": "4",
-            "temp_min": "-2"
+            "fenomen_descriere": "Variabil / temporar noros",
+            "fenomen_simbol": "1400",
+            "temp_max": "5",
+            "temp_min": "-4"
           },
           {
             "@attributes": {
               "data": "2026-12-06"
             },
-            "fenomen_descriere": "Noros cu ninsoare moderata",
-            "fenomen_simbol": "3772",
-            "temp_max": "1",
+            "fenomen_descriere": "Noros",
+            "fenomen_simbol": "3700",
+            "temp_max": "3",
             "temp_min": "-4"
+          },
+          {
+            "@attributes": {
+              "data": "2026-12-07"
+            },
+            "fenomen_descriere": "Variabil / temporar noros",
+            "fenomen_simbol": "1400",
+            "temp_max": "3",
+            "temp_min": "-6"
           }
         ]
       },
@@ -432,24 +432,15 @@
         "@attributes": {
           "nume": "Sibiu"
         },
-        "DataPrognozei": "2026-12-01",
+        "DataPrognozei": "2026-12-02",
         "prognoza": [
-          {
-            "@attributes": {
-              "data": "2026-12-02"
-            },
-            "fenomen_descriere": "Variabil / temporar noros",
-            "fenomen_simbol": "1400",
-            "temp_max": "3",
-            "temp_min": "-11"
-          },
           {
             "@attributes": {
               "data": "2026-12-03"
             },
             "fenomen_descriere": "Variabil / temporar noros",
             "fenomen_simbol": "1400",
-            "temp_max": "4",
+            "temp_max": "5",
             "temp_min": "-11"
           },
           {
@@ -465,19 +456,28 @@
             "@attributes": {
               "data": "2026-12-05"
             },
-            "fenomen_descriere": "Noros cu ninsoare",
-            "fenomen_simbol": "3770",
-            "temp_max": "0",
-            "temp_min": "-6"
+            "fenomen_descriere": "Variabil / temporar noros",
+            "fenomen_simbol": "1400",
+            "temp_max": "1",
+            "temp_min": "-7"
           },
           {
             "@attributes": {
               "data": "2026-12-06"
             },
-            "fenomen_descriere": "Noros cu ninsoare",
-            "fenomen_simbol": "3770",
-            "temp_max": "-1",
-            "temp_min": "-5"
+            "fenomen_descriere": "Variabil / temporar noros",
+            "fenomen_simbol": "1400",
+            "temp_max": "0",
+            "temp_min": "-6"
+          },
+          {
+            "@attributes": {
+              "data": "2026-12-07"
+            },
+            "fenomen_descriere": "Variabil / temporar noros",
+            "fenomen_simbol": "1400",
+            "temp_max": "1",
+            "temp_min": "-9"
           }
         ]
       },
@@ -485,17 +485,8 @@
         "@attributes": {
           "nume": "Sulina"
         },
-        "DataPrognozei": "2026-12-01",
+        "DataPrognozei": "2026-12-02",
         "prognoza": [
-          {
-            "@attributes": {
-              "data": "2026-12-02"
-            },
-            "fenomen_descriere": "Variabil / temporar noros",
-            "fenomen_simbol": "1400",
-            "temp_max": "1",
-            "temp_min": "-2"
-          },
           {
             "@attributes": {
               "data": "2026-12-03"
@@ -503,7 +494,7 @@
             "fenomen_descriere": "Variabil / temporar noros",
             "fenomen_simbol": "1400",
             "temp_max": "3",
-            "temp_min": "-2"
+            "temp_min": "-3"
           },
           {
             "@attributes": {
@@ -512,25 +503,34 @@
             "fenomen_descriere": "Noros",
             "fenomen_simbol": "3700",
             "temp_max": "4",
-            "temp_min": "0"
+            "temp_min": "-1"
           },
           {
             "@attributes": {
               "data": "2026-12-05"
             },
-            "fenomen_descriere": "Noros cu ninsoare",
-            "fenomen_simbol": "3770",
-            "temp_max": "3",
+            "fenomen_descriere": "Noros",
+            "fenomen_simbol": "3700",
+            "temp_max": "2",
             "temp_min": "0"
           },
           {
             "@attributes": {
               "data": "2026-12-06"
             },
-            "fenomen_descriere": "Noros cu ninsoare moderata",
-            "fenomen_simbol": "3772",
+            "fenomen_descriere": "Noros",
+            "fenomen_simbol": "3700",
             "temp_max": "-1",
-            "temp_min": "-2"
+            "temp_min": "-1"
+          },
+          {
+            "@attributes": {
+              "data": "2026-12-07"
+            },
+            "fenomen_descriere": "Variabil / temporar noros",
+            "fenomen_simbol": "1400",
+            "temp_max": "-1",
+            "temp_min": "-5"
           }
         ]
       }
