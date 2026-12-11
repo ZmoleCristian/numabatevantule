@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-11T05:00:00+02:00",
+  "date": "2026-12-11T22:00:00+02:00",
   "features": [
     {
       "geometry": {
@@ -11,16 +11,40 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "ADAMCLISI",
-        "presiunetext": "990.5 mb, in scadere",
+        "presiunetext": "987.4 mb, in scadere",
         "tempapa": "indisponibil",
-        "tempe": "1.8",
-        "umezeala": 90,
-        "vant": "4.7 m/s, directia : VSV",
+        "tempe": "4.6",
+        "umezeala": 76,
+        "vant": "4.2 m/s, directia : S",
+        "zapada": "indisponibil"
+      },
+      "type": "feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          "3024592.430000",
+          "5797145.790000"
+        ],
+        "type": "Point",
+        "zoom": 0
+      },
+      "properties": {
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "aer cetos",
+        "icon": "11",
+        "nebulozitate": "indisponibil",
+        "nume": "ADJUD",
+        "presiunetext": "989.9 mb, stationara",
+        "tempapa": "indisponibil",
+        "tempe": "0.8",
+        "umezeala": 86,
+        "vant": "0.5 m/s, directia : E",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -35,16 +59,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "ALBA IULIA",
-        "presiunetext": "977.8 mb, variabila",
+        "presiunetext": "975.1 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "0.6",
-        "umezeala": 96,
-        "vant": "0.8 m/s, directia : S",
+        "tempe": "4.4",
+        "umezeala": 87,
+        "vant": "2.2 m/s, directia : SSV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -59,16 +83,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
-        "icon": "2",
-        "nebulozitate": "cer senin",
+        "icon": "5",
+        "nebulozitate": "cer acoperit",
         "nume": "ALEXANDRIA",
-        "presiunetext": "1000.6 mb, variabila",
+        "presiunetext": "997.1 mb, stationara",
         "tempapa": "indisponibil",
-        "tempe": "0.4",
-        "umezeala": 89,
-        "vant": "1.4 m/s, directia : S",
+        "tempe": "2.9",
+        "umezeala": 91,
+        "vant": "1.1 m/s, directia : SSV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -83,20 +107,20 @@
         "zoom": 1
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
-        "icon": "84",
-        "nebulozitate": "indisponibil",
+        "icon": "5",
+        "nebulozitate": "cer acoperit",
         "nume": "ARAD",
         "offset": [
           15,
           -11
         ],
-        "presiunetext": "990.7 mb, variabila",
+        "presiunetext": "993.8 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "3.8",
-        "umezeala": 89,
-        "vant": "9.1 m/s, directia : SE",
+        "tempe": "2.7",
+        "umezeala": 77,
+        "vant": "3.6 m/s, directia : VNV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -111,16 +135,16 @@
         "zoom": 1
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "indisponibil",
-        "icon": "2",
-        "nebulozitate": "cer senin",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "aer cetos",
+        "icon": "11",
+        "nebulozitate": "cer acoperit",
         "nume": "BACAU",
-        "presiunetext": "985.7 mb, in scadere",
+        "presiunetext": "981.2 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "-1.1",
-        "umezeala": 86,
-        "vant": "1.7 m/s, directia : S",
+        "tempe": "1.5",
+        "umezeala": 83,
+        "vant": "2.2 m/s, directia : S",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -135,16 +159,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "indisponibil",
-        "icon": "84",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "ploaie",
+        "icon": "18",
         "nebulozitate": "indisponibil",
         "nume": "BACLES",
-        "presiunetext": "971.2 mb, variabila",
+        "presiunetext": "968.6 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "1.0",
-        "umezeala": 95,
-        "vant": "2.2 m/s, directia : VSV",
+        "tempe": "1.5",
+        "umezeala": 100,
+        "vant": "4.4 m/s, directia : SV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -159,17 +183,17 @@
         "zoom": 1
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "5",
         "nebulozitate": "cer acoperit",
         "nume": "BAIA MARE",
-        "presiunetext": "983.3 mb, variabila",
+        "presiunetext": "981.6 mb, in crestere",
         "tempapa": "indisponibil",
         "tempe": "1.5",
         "umezeala": 87,
-        "vant": "2.6 m/s, directia : E",
-        "zapada": "10 cm la ora 02"
+        "vant": "3.7 m/s, directia : VNV",
+        "zapada": "8 cm la ora 20"
       },
       "type": "feature"
     },
@@ -183,16 +207,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "aversa ploaie",
+        "icon": "49",
         "nebulozitate": "indisponibil",
         "nume": "BAILE HERCULANE",
-        "presiunetext": "985.8 mb, variabila",
+        "presiunetext": "982.9 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "0.8",
-        "umezeala": 99,
-        "vant": "1.2 m/s, directia : NNE",
+        "tempe": "3.8",
+        "umezeala": 94,
+        "vant": "0.9 m/s, directia : N",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -207,16 +231,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "ploaie",
+        "icon": "18",
         "nebulozitate": "indisponibil",
         "nume": "BAILESTI",
-        "presiunetext": "1002.5 mb, in scadere",
+        "presiunetext": "999.9 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-1.4",
-        "umezeala": 96,
-        "vant": "0.8 m/s, directia : E",
+        "tempe": "2.2",
+        "umezeala": 99,
+        "vant": "2.0 m/s, directia : VNV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -231,17 +255,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "BAISOARA",
-        "presiunetext": "851.3 mb, variabila",
+        "presiunetext": "849.6 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-1.0",
-        "umezeala": 78,
-        "vant": "2.7 m/s, directia : VSV",
-        "zapada": "5 cm la ora 02"
+        "tempe": "-3.7",
+        "umezeala": 77,
+        "vant": "2.2 m/s, directia : V",
+        "zapada": "4 cm la ora 20"
       },
       "type": "feature"
     },
@@ -255,17 +279,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "indisponibil",
-        "icon": "84",
-        "nebulozitate": "indisponibil",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "ninsoare",
+        "icon": "42",
+        "nebulozitate": "cer invizibil",
         "nume": "BALEA LAC",
-        "presiunetext": "780.1 mb, variabila",
+        "presiunetext": "777.8 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-7.2",
-        "umezeala": 87,
-        "vant": "3.8 m/s, directia : S",
-        "zapada": "36 cm la ora 02"
+        "tempe": "-5.8",
+        "umezeala": 92,
+        "vant": "7.7 m/s, directia : N",
+        "zapada": "36 cm la ora 20"
       },
       "type": "feature"
     },
@@ -279,16 +303,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "BANLOC",
-        "presiunetext": "996.5 mb, variabila",
+        "presiunetext": "999.0 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "3.9",
-        "umezeala": 90,
-        "vant": "7.0 m/s, directia : SSE",
+        "tempe": "3.7",
+        "umezeala": 78,
+        "vant": "3.2 m/s, directia : NNV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -303,17 +327,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "ploaie",
+        "icon": "18",
         "nebulozitate": "indisponibil",
         "nume": "BARAOLT",
-        "presiunetext": "948.1 mb, in scadere",
+        "presiunetext": "944.0 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "-2.1",
-        "umezeala": 94,
-        "vant": "0.9 m/s, directia : E",
-        "zapada": "2 cm la ora 02"
+        "tempe": "0.3",
+        "umezeala": 97,
+        "vant": "0.6 m/s, directia : N",
+        "zapada": "2 cm la ora 20"
       },
       "type": "feature"
     },
@@ -327,16 +351,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "BARLAD",
-        "presiunetext": "986.8 mb, in scadere",
+        "presiunetext": "982.3 mb, stationara",
         "tempapa": "indisponibil",
-        "tempe": "-2.9",
-        "umezeala": 89,
-        "vant": "2.5 m/s, directia : SSV",
+        "tempe": "2.4",
+        "umezeala": 86,
+        "vant": "4.0 m/s, directia : SSV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -351,17 +375,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "indisponibil",
-        "icon": "84",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "ploaie",
+        "icon": "18",
         "nebulozitate": "indisponibil",
         "nume": "BARNOVA (RADAR)",
-        "presiunetext": "959.4 mb, in scadere",
+        "presiunetext": "955.3 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-0.3",
-        "umezeala": 78,
-        "vant": "2.4 m/s, directia : SSE",
-        "zapada": "4 cm la ora 02"
+        "tempe": "1.7",
+        "umezeala": 84,
+        "vant": "2.8 m/s, directia : SSE",
+        "zapada": "2 cm la ora 20"
       },
       "type": "feature"
     },
@@ -375,17 +399,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "indisponibil",
-        "icon": "84",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "aversa ploaie",
+        "icon": "49",
         "nebulozitate": "indisponibil",
         "nume": "BATOS",
-        "presiunetext": "954.1 mb, variabila",
+        "presiunetext": "950.8 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "0.4",
-        "umezeala": 90,
-        "vant": "2.9 m/s, directia : ESE",
-        "zapada": "2 cm la ora 02"
+        "tempe": "1.5",
+        "umezeala": 97,
+        "vant": "1.8 m/s, directia : NNV",
+        "zapada": "indisponibil"
       },
       "type": "feature"
     },
@@ -399,16 +423,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
-        "icon": "2",
-        "nebulozitate": "cer senin",
+        "icon": "5",
+        "nebulozitate": "cer acoperit",
         "nume": "BECHET",
-        "presiunetext": "1005.4 mb, in scadere",
+        "presiunetext": "1002.2 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-1.8",
+        "tempe": "2.6",
         "umezeala": 99,
-        "vant": "0.8 m/s, directia : NNV",
+        "vant": "0.7 m/s, directia : V",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -423,16 +447,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;21:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "BISOCA",
-        "presiunetext": "907.3 mb, variabila",
+        "presiunetext": "903.8 mb, stationara",
         "tempapa": "indisponibil",
-        "tempe": "0.9",
-        "umezeala": 71,
-        "vant": "5.5 m/s, directia : VNV",
+        "tempe": "0.5",
+        "umezeala": 79,
+        "vant": "1.4 m/s, directia : ESE",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -447,17 +471,17 @@
         "zoom": 1
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "aer cetos",
         "icon": "11",
         "nebulozitate": "indisponibil",
         "nume": "BISTRITA",
-        "presiunetext": "962.8 mb, variabila",
+        "presiunetext": "959.8 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "0.2",
-        "umezeala": 92,
-        "vant": "0.3 m/s, directia : E",
-        "zapada": "indisponibil"
+        "tempe": "1.8",
+        "umezeala": 95,
+        "vant": "1.1 m/s, directia : V",
+        "zapada": "discontinuu "
       },
       "type": "feature"
     },
@@ -471,16 +495,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "BLAJ",
-        "presiunetext": "967.0 mb, in scadere",
+        "presiunetext": "963.0 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "0.0",
-        "umezeala": 92,
-        "vant": "3.7 m/s, directia : SSE",
+        "tempe": "3.8",
+        "umezeala": 87,
+        "vant": "11.8 m/s, directia : SV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -495,16 +519,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "indisponibil",
-        "icon": "84",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "aversa ploaie",
+        "icon": "49",
         "nebulozitate": "indisponibil",
         "nume": "BOITA",
-        "presiunetext": "945.5 mb, variabila",
+        "presiunetext": "943.0 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-1.9",
-        "umezeala": 92,
-        "vant": "6.0 m/s, directia : S",
+        "tempe": "1.7",
+        "umezeala": 88,
+        "vant": "5.2 m/s, directia : S",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -519,16 +543,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "BOROD",
-        "presiunetext": "964.1 mb, variabila",
+        "presiunetext": "966.1 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "4.7",
-        "umezeala": 75,
-        "vant": "2.9 m/s, directia : S",
+        "tempe": "1.4",
+        "umezeala": 88,
+        "vant": "2.0 m/s, directia : NV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -543,17 +567,17 @@
         "zoom": 1
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "BOTOSANI",
-        "presiunetext": "984.8 mb, in scadere",
+        "presiunetext": "982.5 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "0.5",
-        "umezeala": 77,
-        "vant": "1.8 m/s, directia : SE",
-        "zapada": "indisponibil"
+        "tempe": "3.2",
+        "umezeala": 78,
+        "vant": "4.3 m/s, directia : NV",
+        "zapada": "discontinuu "
       },
       "type": "feature"
     },
@@ -567,16 +591,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "ceata",
-        "icon": "29",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "BOZOVICI",
-        "presiunetext": "978.8 mb, variabila",
+        "presiunetext": "977.4 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "0.9",
-        "umezeala": 99,
-        "vant": "0.2 m/s, directia : SV",
+        "tempe": "2.1",
+        "umezeala": 98,
+        "vant": "2.2 m/s, directia : NNV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -591,20 +615,20 @@
         "zoom": 1
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "BRAILA",
         "offset": [
           10,
           -8
         ],
-        "presiunetext": "1007.3 mb, in scadere",
+        "presiunetext": "1003.4 mb, stationara",
         "tempapa": "indisponibil",
-        "tempe": "-2.0",
-        "umezeala": 96,
-        "vant": "2.3 m/s, directia : SSE",
+        "tempe": "3.8",
+        "umezeala": 84,
+        "vant": "3.4 m/s, directia : S",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -619,17 +643,17 @@
         "zoom": 1
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
-        "nebulozitate": "indisponibil",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "ninsoare",
+        "icon": "42",
+        "nebulozitate": "cer acoperit",
         "nume": "BRASOV GHIMBAV",
-        "presiunetext": "945.0 mb, in scadere",
+        "presiunetext": "941.1 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "-3.2",
-        "umezeala": 95,
-        "vant": "0.6 m/s, directia : N",
-        "zapada": "2 cm la ora 02"
+        "tempe": "0.3",
+        "umezeala": 91,
+        "vant": "1.2 m/s, directia : SSE",
+        "zapada": "1 cm la ora 20"
       },
       "type": "feature"
     },
@@ -643,16 +667,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "ceata",
-        "icon": "29",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "ninsoare",
+        "icon": "83",
         "nebulozitate": "indisponibil",
         "nume": "BUCIN",
-        "presiunetext": "858.0 mb, variabila",
+        "presiunetext": "854.9 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "-5.1",
-        "umezeala": 96,
-        "vant": "2.0 m/s, directia : SSV",
+        "tempe": "-2.2",
+        "umezeala": 99,
+        "vant": "3.6 m/s, directia : SSV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -667,16 +691,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "ceata",
-        "icon": "29",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "5",
         "nebulozitate": "cer acoperit",
         "nume": "BUCURESTI AFUMATI",
-        "presiunetext": "999.5 mb, in scadere",
+        "presiunetext": "995.6 mb, stationara",
         "tempapa": "indisponibil",
-        "tempe": "-1.1",
-        "umezeala": 99,
-        "vant": "1.9 m/s, directia : V",
+        "tempe": "5.3",
+        "umezeala": 72,
+        "vant": "1.7 m/s, directia : V",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -691,16 +715,16 @@
         "zoom": 1
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "ceata",
-        "icon": "29",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "BUCURESTI BANEASA",
-        "presiunetext": "998.3 mb, variabila",
+        "presiunetext": "994.7 mb, stationara",
         "tempapa": "indisponibil",
-        "tempe": "-2.0",
-        "umezeala": 99,
-        "vant": "0.8 m/s, directia : V",
+        "tempe": "4.8",
+        "umezeala": 75,
+        "vant": "1.6 m/s, directia : VSV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -715,16 +739,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "BUCURESTI FILARET",
-        "presiunetext": "999.4 mb, in scadere",
+        "presiunetext": "995.7 mb, stationara",
         "tempapa": "indisponibil",
-        "tempe": "-1.1",
-        "umezeala": 97,
-        "vant": "1.2 m/s, directia : SV",
+        "tempe": "4.9",
+        "umezeala": 76,
+        "vant": "1.4 m/s, directia : SV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -739,16 +763,16 @@
         "zoom": 1
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "BUZAU",
-        "presiunetext": "997.1 mb, in scadere",
+        "presiunetext": "993.2 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-5.2",
-        "umezeala": 87,
-        "vant": "1.8 m/s, directia : VSV",
+        "tempe": "1.7",
+        "umezeala": 88,
+        "vant": "5.5 m/s, directia : SSV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -763,16 +787,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "indisponibil",
-        "icon": "84",
-        "nebulozitate": "indisponibil",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "ploaie",
+        "icon": "18",
+        "nebulozitate": "cer acoperit",
         "nume": "CALAFAT",
-        "presiunetext": "1001.9 mb, in scadere",
+        "presiunetext": "1000.0 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "0.8",
-        "umezeala": 95,
-        "vant": "1.9 m/s, directia : ENE",
+        "tempe": "2.9",
+        "umezeala": 98,
+        "vant": "1.9 m/s, directia : NNV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -787,16 +811,16 @@
         "zoom": 1
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "CALARASI",
-        "presiunetext": "1007.5 mb, in scadere",
+        "presiunetext": "1003.6 mb, in scadere",
         "tempapa": "indisponibil",
-        "tempe": "1.1",
-        "umezeala": 90,
-        "vant": "1.4 m/s, directia : VSV",
+        "tempe": "6.9",
+        "umezeala": 62,
+        "vant": "1.8 m/s, directia : S",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -811,17 +835,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "indisponibil",
-        "icon": "84",
-        "nebulozitate": "indisponibil",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "ceata cu depunere de chiciura",
+        "icon": "34",
+        "nebulozitate": "cer invizibil",
         "nume": "CALIMANI (RETITIS)",
-        "presiunetext": "779.9 mb, variabila",
+        "presiunetext": "778.4 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-7.8",
+        "tempe": "-6.6",
         "umezeala": 94,
-        "vant": "20.0 m/s, directia : V",
-        "zapada": "26 cm la ora 02"
+        "vant": "12.2 m/s, directia : V",
+        "zapada": "33 cm la ora 20"
       },
       "type": "feature"
     },
@@ -835,17 +859,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "aer cetos",
         "icon": "11",
         "nebulozitate": "indisponibil",
         "nume": "CAMPENI (BISTRA)",
-        "presiunetext": "934.9 mb, variabila",
+        "presiunetext": "932.5 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-0.9",
-        "umezeala": 97,
-        "vant": "0.2 m/s, directia : VSV",
-        "zapada": "indisponibil"
+        "tempe": "0.6",
+        "umezeala": 93,
+        "vant": "0.6 m/s, directia : NNV",
+        "zapada": "1 cm la ora 20"
       },
       "type": "feature"
     },
@@ -859,16 +883,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "CAMPINA",
-        "presiunetext": "952.8 mb, in scadere",
+        "presiunetext": "949.2 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-3.1",
-        "umezeala": 88,
-        "vant": "1.1 m/s, directia : NNV",
+        "tempe": "1.9",
+        "umezeala": 83,
+        "vant": "0.6 m/s, directia : SE",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -883,16 +907,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "CAMPULUNG MUSCEL",
-        "presiunetext": "927.8 mb, in scadere",
+        "presiunetext": "924.5 mb, in scadere",
         "tempapa": "indisponibil",
-        "tempe": "-4.4",
-        "umezeala": 86,
-        "vant": "1.8 m/s, directia : VNV",
+        "tempe": "-0.3",
+        "umezeala": 90,
+        "vant": "0.3 m/s, directia : SSE",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -907,16 +931,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "indisponibil",
-        "icon": "84",
-        "nebulozitate": "indisponibil",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "aer cetos",
+        "icon": "11",
+        "nebulozitate": "cer acoperit",
         "nume": "CARACAL",
-        "presiunetext": "996.8 mb, in scadere",
+        "presiunetext": "993.5 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "-0.6",
-        "umezeala": 97,
-        "vant": "0.8 m/s, directia : V",
+        "tempe": "2.0",
+        "umezeala": 95,
+        "vant": "1.1 m/s, directia : VSV",
         "zapada": "discontinuu "
       },
       "type": "feature"
@@ -931,17 +955,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "5",
         "nebulozitate": "cer acoperit",
         "nume": "CARANSEBES",
-        "presiunetext": "979.1 mb, in scadere",
+        "presiunetext": "978.6 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "2.3",
-        "umezeala": 88,
-        "vant": "2.4 m/s, directia : SSE",
-        "zapada": "indisponibil"
+        "tempe": "2.4",
+        "umezeala": 97,
+        "vant": "1.8 m/s, directia : S",
+        "zapada": "discontinuu "
       },
       "type": "feature"
     },
@@ -955,17 +979,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "ceata cu depunere de chiciura",
         "icon": "34",
         "nebulozitate": "cer invizibil",
         "nume": "CEAHLAU TOACA",
-        "presiunetext": "792.2 mb, variabila",
+        "presiunetext": "791.1 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-7.2",
-        "umezeala": 94,
-        "vant": "13.0 m/s, directia : V",
-        "zapada": "17 cm la ora 02"
+        "tempe": "-5.5",
+        "umezeala": 96,
+        "vant": "9.8 m/s, directia : V",
+        "zapada": "18 cm la ora 20"
       },
       "type": "feature"
     },
@@ -979,16 +1003,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "CERNAVODA",
-        "presiunetext": "998.9 mb, in scadere",
+        "presiunetext": "995.5 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "0.2",
-        "umezeala": 98,
-        "vant": "1.2 m/s, directia : VSV",
+        "tempe": "5.5",
+        "umezeala": 71,
+        "vant": "2.2 m/s, directia : S",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1003,16 +1027,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
-        "icon": "84",
-        "nebulozitate": "indisponibil",
+        "icon": "5",
+        "nebulozitate": "cer acoperit",
         "nume": "CHISINEU CRIS",
-        "presiunetext": "992.7 mb, variabila",
+        "presiunetext": "995.6 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "4.7",
-        "umezeala": 86,
-        "vant": "6.6 m/s, directia : S",
+        "tempe": "2.5",
+        "umezeala": 79,
+        "vant": "3.1 m/s, directia : VNV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1027,16 +1051,16 @@
         "zoom": 1
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "CLUJ-NAPOCA",
-        "presiunetext": "956.9 mb, variabila",
+        "presiunetext": "955.1 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "-1.1",
-        "umezeala": 92,
-        "vant": "0.8 m/s, directia : E",
+        "tempe": "2.8",
+        "umezeala": 71,
+        "vant": "5.1 m/s, directia : VNV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1051,16 +1075,16 @@
         "zoom": 1
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
-        "icon": "2",
-        "nebulozitate": "cer senin",
+        "icon": "5",
+        "nebulozitate": "cer acoperit",
         "nume": "CONSTANTA",
-        "presiunetext": "1008.5 mb, in scadere",
+        "presiunetext": "1004.9 mb, in scadere",
         "tempapa": "indisponibil",
-        "tempe": "1.6",
-        "umezeala": 88,
-        "vant": "1.7 m/s, directia : SV",
+        "tempe": "6.3",
+        "umezeala": 82,
+        "vant": "1.9 m/s, directia : SV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1075,16 +1099,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "ceata",
-        "icon": "29",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "CORUGEA",
-        "presiunetext": "982.4 mb, in scadere",
+        "presiunetext": "979.4 mb, in scadere",
         "tempapa": "indisponibil",
-        "tempe": "0.2",
-        "umezeala": 100,
-        "vant": "3.6 m/s, directia : V",
+        "tempe": "4.5",
+        "umezeala": 72,
+        "vant": "4.3 m/s, directia : S",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1099,16 +1123,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "COTNARI",
-        "presiunetext": "969.9 mb, in scadere",
+        "presiunetext": "966.0 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "0.5",
-        "umezeala": 78,
-        "vant": "6.0 m/s, directia : SSV",
+        "tempe": "4.6",
+        "umezeala": 70,
+        "vant": "5.1 m/s, directia : SV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1123,16 +1147,16 @@
         "zoom": 1
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "indisponibil",
-        "icon": "84",
-        "nebulozitate": "indisponibil",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "ploaie",
+        "icon": "18",
+        "nebulozitate": "cer acoperit",
         "nume": "CRAIOVA",
-        "presiunetext": "986.2 mb, in scadere",
+        "presiunetext": "983.1 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "0.7",
-        "umezeala": 95,
-        "vant": "1.1 m/s, directia : SSE",
+        "tempe": "1.7",
+        "umezeala": 98,
+        "vant": "1.8 m/s, directia : SSV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1147,17 +1171,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aversa ninsoare",
-        "icon": "43",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "CUNTU",
-        "presiunetext": "841.9 mb, variabila",
+        "presiunetext": "840.5 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-2.6",
-        "umezeala": 83,
-        "vant": "1.2 m/s, directia : SSE",
-        "zapada": "indisponibil"
+        "tempe": "-4.1",
+        "umezeala": 94,
+        "vant": "0.2 m/s, directia : E",
+        "zapada": "25 cm la ora 20"
       },
       "type": "feature"
     },
@@ -1171,16 +1195,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "CURTEA DE ARGES",
-        "presiunetext": "954.5 mb, variabila",
+        "presiunetext": "951.1 mb, in scadere",
         "tempapa": "indisponibil",
-        "tempe": "-6.5",
-        "umezeala": 94,
-        "vant": "0.8 m/s, directia : N",
+        "tempe": "0.6",
+        "umezeala": 96,
+        "vant": "0.2 m/s, directia : S",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1195,16 +1219,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "DARABANI",
-        "presiunetext": "972.2 mb, in scadere",
+        "presiunetext": "970.5 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-2.0",
-        "umezeala": 90,
-        "vant": "4.4 m/s, directia : S",
+        "tempe": "1.6",
+        "umezeala": 89,
+        "vant": "4.1 m/s, directia : VNV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1219,16 +1243,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "DEDULESTI-MORARESTI",
-        "presiunetext": "943.0 mb, variabila",
+        "presiunetext": "940.0 mb, stationara",
         "tempapa": "indisponibil",
-        "tempe": "-5.5",
-        "umezeala": 93,
-        "vant": "1.7 m/s, directia : V",
+        "tempe": "0.4",
+        "umezeala": 99,
+        "vant": "0.7 m/s, directia : N",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1243,17 +1267,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "aer cetos",
         "icon": "11",
         "nebulozitate": "indisponibil",
         "nume": "DEJ",
-        "presiunetext": "978.5 mb, variabila",
+        "presiunetext": "975.7 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "-0.3",
-        "umezeala": 93,
-        "vant": "0.3 m/s, directia : E",
-        "zapada": "3 cm la ora 02"
+        "tempe": "0.5",
+        "umezeala": 98,
+        "vant": "0.5 m/s, directia : SSE",
+        "zapada": "1 cm la ora 20"
       },
       "type": "feature"
     },
@@ -1267,16 +1291,16 @@
         "zoom": 1
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
-        "nebulozitate": "indisponibil",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "5",
+        "nebulozitate": "cer acoperit",
         "nume": "DEVA",
-        "presiunetext": "978.8 mb, variabila",
+        "presiunetext": "977.5 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "0.5",
-        "umezeala": 99,
-        "vant": "1.1 m/s, directia : SV",
+        "tempe": "4.6",
+        "umezeala": 79,
+        "vant": "3.0 m/s, directia : V",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1291,16 +1315,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "ceata",
-        "icon": "29",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "aversa ploaie",
+        "icon": "49",
         "nebulozitate": "indisponibil",
         "nume": "DRAGASANI",
-        "presiunetext": "975.8 mb, in scadere",
+        "presiunetext": "972.4 mb, stationara",
         "tempapa": "indisponibil",
-        "tempe": "-2.1",
-        "umezeala": 96,
-        "vant": "1.1 m/s, directia : NV",
+        "tempe": "1.4",
+        "umezeala": 97,
+        "vant": "1.0 m/s, directia : SV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1315,16 +1339,16 @@
         "zoom": 1
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
-        "nebulozitate": "cer senin",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "5",
+        "nebulozitate": "cer acoperit",
         "nume": "DROBETA TURNU SEVERIN",
-        "presiunetext": "999.7 mb, variabila",
+        "presiunetext": "997.5 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "0.3",
-        "umezeala": 97,
-        "vant": "1.0 m/s, directia : ESE",
+        "tempe": "2.7",
+        "umezeala": 99,
+        "vant": "1.2 m/s, directia : SSV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1339,16 +1363,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "DUMBRAVENI",
-        "presiunetext": "969.3 mb, variabila",
+        "presiunetext": "965.8 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-1.8",
-        "umezeala": 96,
-        "vant": "1.7 m/s, directia : E",
+        "tempe": "0.8",
+        "umezeala": 100,
+        "vant": "1.1 m/s, directia : S",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1363,17 +1387,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "DUMBRAVITA DE CODRU",
-        "presiunetext": "934.7 mb, variabila",
+        "presiunetext": "936.2 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "2.9",
-        "umezeala": 83,
-        "vant": "6.0 m/s, directia : S",
-        "zapada": "4 cm la ora 02"
+        "tempe": "-0.8",
+        "umezeala": 94,
+        "vant": "1.4 m/s, directia : VSV",
+        "zapada": "indisponibil"
       },
       "type": "feature"
     },
@@ -1387,17 +1411,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "aversa ploaie",
+        "icon": "49",
         "nebulozitate": "indisponibil",
         "nume": "FAGARAS",
-        "presiunetext": "957.0 mb, variabila",
+        "presiunetext": "954.1 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "-1.0",
-        "umezeala": 96,
-        "vant": "1.6 m/s, directia : E",
-        "zapada": "1 cm la ora 02"
+        "tempe": "0.2",
+        "umezeala": 99,
+        "vant": "1.7 m/s, directia : VNV",
+        "zapada": "1 cm la ora 20"
       },
       "type": "feature"
     },
@@ -1411,16 +1435,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "FETESTI",
-        "presiunetext": "1002.7 mb, variabila",
+        "presiunetext": "999.0 mb, in scadere",
         "tempapa": "indisponibil",
-        "tempe": "-0.8",
-        "umezeala": 100,
-        "vant": "3.3 m/s, directia : SV",
+        "tempe": "5.0",
+        "umezeala": 74,
+        "vant": "1.9 m/s, directia : S",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1435,16 +1459,16 @@
         "zoom": 1
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "aer cetos",
         "icon": "11",
         "nebulozitate": "indisponibil",
         "nume": "FOCSANI",
-        "presiunetext": "1001.9 mb, in scadere",
+        "presiunetext": "996.8 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "-5.1",
-        "umezeala": 93,
-        "vant": "0.1 m/s, directia : NNV",
+        "tempe": "2.9",
+        "umezeala": 74,
+        "vant": "1.1 m/s, directia : NV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1459,17 +1483,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "indisponibil",
-        "icon": "2",
-        "nebulozitate": "cer senin",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "ceata",
+        "icon": "29",
+        "nebulozitate": "cer invizibil",
         "nume": "FUNDATA",
-        "presiunetext": "851.1 mb, variabila",
+        "presiunetext": "848.2 mb, stationara",
         "tempapa": "indisponibil",
-        "tempe": "-2.9",
-        "umezeala": 87,
-        "vant": "1.9 m/s, directia : SV",
-        "zapada": "3 cm la ora 02"
+        "tempe": "-2.4",
+        "umezeala": 100,
+        "vant": "2.1 m/s, directia : SV",
+        "zapada": "3 cm la ora 20"
       },
       "type": "feature"
     },
@@ -1483,20 +1507,20 @@
         "zoom": 2
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "GALATI",
         "offset": [
           -48,
           0
         ],
-        "presiunetext": "999.8 mb, in scadere",
+        "presiunetext": "996.0 mb, stationara",
         "tempapa": "indisponibil",
-        "tempe": "-1.1",
-        "umezeala": 96,
-        "vant": "2.2 m/s, directia : SSV",
+        "tempe": "5.2",
+        "umezeala": 74,
+        "vant": "3.4 m/s, directia : S",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1511,16 +1535,16 @@
         "zoom": 2
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
-        "icon": "2",
-        "nebulozitate": "cer senin",
+        "icon": "5",
+        "nebulozitate": "cer acoperit",
         "nume": "GIURGIU",
-        "presiunetext": "1006.9 mb, variabila",
+        "presiunetext": "1003.5 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "1.9",
-        "umezeala": 89,
-        "vant": "2.4 m/s, directia : SV",
+        "tempe": "2.8",
+        "umezeala": 87,
+        "vant": "1.2 m/s, directia : VSV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1535,16 +1559,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "GORGOVA",
-        "presiunetext": "1008.8 mb, in scadere",
+        "presiunetext": "1005.5 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-1.9",
-        "umezeala": 98,
-        "vant": "1.6 m/s, directia : S",
+        "tempe": "5.3",
+        "umezeala": 86,
+        "vant": "2.9 m/s, directia : SSV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1559,16 +1583,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "ceata",
-        "icon": "29",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "GRIVITA",
-        "presiunetext": "1003.4 mb, variabila",
+        "presiunetext": "999.9 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-1.8",
-        "umezeala": 96,
-        "vant": "3.6 m/s, directia : SV",
+        "tempe": "3.0",
+        "umezeala": 82,
+        "vant": "2.1 m/s, directia : SSV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1583,16 +1607,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
-        "nebulozitate": "cer senin",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "84",
+        "nebulozitate": "indisponibil",
         "nume": "GURA PORTITEI",
-        "presiunetext": "1009.3 mb, in scadere",
+        "presiunetext": "1006.0 mb, in scadere",
         "tempapa": "indisponibil",
-        "tempe": "-0.1",
-        "umezeala": 96,
-        "vant": "3.6 m/s, directia : SV",
+        "tempe": "7.1",
+        "umezeala": 87,
+        "vant": "7.9 m/s, directia : SSV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1607,16 +1631,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "GURAHONT",
-        "presiunetext": "985.2 mb, in scadere",
+        "presiunetext": "985.6 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "2.8",
-        "umezeala": 89,
-        "vant": "4.4 m/s, directia : ENE",
+        "tempe": "2.4",
+        "umezeala": 83,
+        "vant": "2.6 m/s, directia : VNV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1631,16 +1655,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "HARSOVA",
-        "presiunetext": "1004.7 mb, variabila",
+        "presiunetext": "1001.2 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-1.7",
-        "umezeala": 99,
-        "vant": "2.2 m/s, directia : SSE",
+        "tempe": "4.7",
+        "umezeala": 77,
+        "vant": "3.2 m/s, directia : S",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1655,17 +1679,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "HOLOD",
-        "presiunetext": "985.7 mb, variabila",
+        "presiunetext": "986.9 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "2.3",
-        "umezeala": 94,
-        "vant": "1.1 m/s, directia : ENE",
-        "zapada": "2 cm la ora 02"
+        "tempe": "2.0",
+        "umezeala": 85,
+        "vant": "2.5 m/s, directia : V",
+        "zapada": "indisponibil"
       },
       "type": "feature"
     },
@@ -1679,17 +1703,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "HUEDIN",
-        "presiunetext": "938.6 mb, variabila",
+        "presiunetext": "938.7 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-2.9",
-        "umezeala": 97,
-        "vant": "0.6 m/s, directia : NV",
-        "zapada": "2 cm la ora 02"
+        "tempe": "0.8",
+        "umezeala": 84,
+        "vant": "3.7 m/s, directia : V",
+        "zapada": "indisponibil"
       },
       "type": "feature"
     },
@@ -1703,16 +1727,16 @@
         "zoom": 1
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
-        "nebulozitate": "indisponibil",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "ploaie",
+        "icon": "18",
+        "nebulozitate": "cer acoperit",
         "nume": "IASI",
-        "presiunetext": "997.6 mb, in scadere",
+        "presiunetext": "992.9 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-2.2",
-        "umezeala": 87,
-        "vant": "1.7 m/s, directia : ENE",
+        "tempe": "2.0",
+        "umezeala": 90,
+        "vant": "1.6 m/s, directia : E",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1727,17 +1751,17 @@
         "zoom": 1
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "IEZER",
-        "presiunetext": "804.9 mb, in scadere",
+        "presiunetext": "802.4 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "-4.6",
-        "umezeala": 99,
-        "vant": "1.3 m/s, directia : N",
-        "zapada": "indisponibil"
+        "tempe": "-5.8",
+        "umezeala": 97,
+        "vant": "1.9 m/s, directia : E",
+        "zapada": "19 cm la ora 20"
       },
       "type": "feature"
     },
@@ -1751,17 +1775,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "aer cetos",
         "icon": "11",
         "nebulozitate": "indisponibil",
         "nume": "INTORSURA BUZAULUI",
-        "presiunetext": "926.5 mb, variabila",
+        "presiunetext": "922.7 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "-1.1",
+        "tempe": "-2.1",
         "umezeala": 94,
-        "vant": "1.0 m/s, directia : SE",
-        "zapada": "indisponibil"
+        "vant": "calm",
+        "zapada": "1 cm la ora 20"
       },
       "type": "feature"
     },
@@ -1775,16 +1799,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "JIMBOLIA",
-        "presiunetext": "996.0 mb, in scadere",
+        "presiunetext": "999.2 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "2.9",
-        "umezeala": 93,
-        "vant": "6.3 m/s, directia : S",
+        "tempe": "2.2",
+        "umezeala": 74,
+        "vant": "3.6 m/s, directia : NV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1799,17 +1823,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "JOSENI",
-        "presiunetext": "918.3 mb, variabila",
+        "presiunetext": "914.7 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-1.7",
+        "tempe": "1.0",
         "umezeala": 87,
-        "vant": "2.0 m/s, directia : ESE",
-        "zapada": "2 cm la ora 02"
+        "vant": "1.3 m/s, directia : SSV",
+        "zapada": "2 cm la ora 20"
       },
       "type": "feature"
     },
@@ -1823,16 +1847,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "JURILOVCA",
-        "presiunetext": "1004.6 mb, in scadere",
+        "presiunetext": "1001.6 mb, in scadere",
         "tempapa": "indisponibil",
-        "tempe": "-1.1",
-        "umezeala": 100,
-        "vant": "1.9 m/s, directia : SSV",
+        "tempe": "3.7",
+        "umezeala": 91,
+        "vant": "3.0 m/s, directia : SSV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1847,17 +1871,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "ceata",
-        "icon": "29",
-        "nebulozitate": "cer invizibil",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "5",
+        "nebulozitate": "cer acoperit",
         "nume": "LACAUTI",
-        "presiunetext": "807.4 mb, in scadere",
+        "presiunetext": "804.9 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "-6.7",
-        "umezeala": 93,
-        "vant": "8.9 m/s, directia : V",
-        "zapada": "46 cm la ora 02"
+        "tempe": "-5.1",
+        "umezeala": 95,
+        "vant": "7.2 m/s, directia : V",
+        "zapada": "46 cm la ora 20"
       },
       "type": "feature"
     },
@@ -1871,16 +1895,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "indisponibil",
-        "icon": "84",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "aer cetos",
+        "icon": "11",
         "nebulozitate": "indisponibil",
         "nume": "LUGOJ",
-        "presiunetext": "992.5 mb, variabila",
+        "presiunetext": "992.8 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "1.9",
-        "umezeala": 93,
-        "vant": "2.6 m/s, directia : SSE",
+        "tempe": "2.7",
+        "umezeala": 99,
+        "vant": "0.5 m/s, directia : SSV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1895,16 +1919,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "MAHMUDIA",
-        "presiunetext": "987.9 mb, in scadere",
+        "presiunetext": "985.1 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-1.1",
-        "umezeala": 97,
-        "vant": "7.4 m/s, directia : SV",
+        "tempe": "3.4",
+        "umezeala": 93,
+        "vant": "9.8 m/s, directia : SSV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1919,16 +1943,16 @@
         "zoom": 2
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "MANGALIA",
-        "presiunetext": "1009.4 mb, in scadere",
+        "presiunetext": "1006.1 mb, in scadere",
         "tempapa": "indisponibil",
-        "tempe": "3.6",
+        "tempe": "6.9",
         "umezeala": 84,
-        "vant": "1.1 m/s, directia : N",
+        "vant": "1.3 m/s, directia : SSE",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1943,16 +1967,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
-        "icon": "2",
-        "nebulozitate": "cer senin",
+        "icon": "4",
+        "nebulozitate": "cer partial noros",
         "nume": "MEDGIDIA",
-        "presiunetext": "1001.5 mb, variabila",
+        "presiunetext": "998.0 mb, in scadere",
         "tempapa": "indisponibil",
-        "tempe": "-0.1",
-        "umezeala": 94,
-        "vant": "3.6 m/s, directia : VSV",
+        "tempe": "4.4",
+        "umezeala": 80,
+        "vant": "4.9 m/s, directia : SV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1967,16 +1991,16 @@
         "zoom": 1
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
-        "icon": "84",
-        "nebulozitate": "indisponibil",
+        "icon": "5",
+        "nebulozitate": "cer acoperit",
         "nume": "MIERCUREA CIUC",
-        "presiunetext": "929.2 mb, variabila",
+        "presiunetext": "924.8 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-0.4",
-        "umezeala": 90,
-        "vant": "2.1 m/s, directia : SV",
+        "tempe": "2.1",
+        "umezeala": 87,
+        "vant": "5.7 m/s, directia : SV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -1991,16 +2015,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "MOLDOVA VECHE",
-        "presiunetext": "998.4 mb, variabila",
+        "presiunetext": "998.7 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "1.0",
-        "umezeala": 94,
-        "vant": "2.2 m/s, directia : N",
+        "tempe": "4.3",
+        "umezeala": 93,
+        "vant": "1.2 m/s, directia : NE",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -2015,16 +2039,16 @@
         "zoom": 2
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "indisponibil",
-        "icon": "84",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "aversa ploaie",
+        "icon": "49",
         "nebulozitate": "indisponibil",
         "nume": "NEGRESTI (VASLUI)",
-        "presiunetext": "990.3 mb, variabila",
+        "presiunetext": "985.5 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-1.4",
-        "umezeala": 87,
-        "vant": "1.2 m/s, directia : E",
+        "tempe": "2.3",
+        "umezeala": 86,
+        "vant": "2.8 m/s, directia : ESE",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -2039,17 +2063,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "5",
         "nebulozitate": "cer acoperit",
         "nume": "OCNA SUGATAG",
-        "presiunetext": "945.1 mb, variabila",
+        "presiunetext": "942.7 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-0.8",
-        "umezeala": 88,
-        "vant": "1.4 m/s, directia : ENE",
-        "zapada": "indisponibil"
+        "tempe": "1.4",
+        "umezeala": 92,
+        "vant": "5.2 m/s, directia : SV",
+        "zapada": "discontinuu "
       },
       "type": "feature"
     },
@@ -2063,17 +2087,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "lapovita",
+        "icon": "18",
         "nebulozitate": "indisponibil",
         "nume": "ODORHEIUL SECUIESC",
-        "presiunetext": "945.4 mb, variabila",
+        "presiunetext": "941.9 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "-1.1",
-        "umezeala": 93,
-        "vant": "1.6 m/s, directia : NE",
-        "zapada": "2 cm la ora 02"
+        "tempe": "0.8",
+        "umezeala": 98,
+        "vant": "0.2 m/s, directia : NNV",
+        "zapada": "indisponibil"
       },
       "type": "feature"
     },
@@ -2087,16 +2111,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "OLTENITA",
-        "presiunetext": "1008.0 mb, in scadere",
+        "presiunetext": "1004.3 mb, stationara",
         "tempapa": "indisponibil",
-        "tempe": "1.3",
-        "umezeala": 91,
-        "vant": "2.5 m/s, directia : VSV",
+        "tempe": "3.2",
+        "umezeala": 84,
+        "vant": "1.3 m/s, directia : V",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -2111,16 +2135,16 @@
         "zoom": 1
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "ORADEA",
-        "presiunetext": "987.7 mb, variabila",
+        "presiunetext": "990.2 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "4.1",
-        "umezeala": 86,
-        "vant": "8.5 m/s, directia : SSE",
+        "tempe": "2.6",
+        "umezeala": 85,
+        "vant": "2.3 m/s, directia : N",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -2135,17 +2159,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "ORAVITA",
-        "presiunetext": "970.4 mb, variabila",
+        "presiunetext": "971.3 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "4.8",
-        "umezeala": 73,
-        "vant": "2.8 m/s, directia : SSE",
-        "zapada": "indisponibil"
+        "tempe": "3.7",
+        "umezeala": 91,
+        "vant": "1.4 m/s, directia : NNV",
+        "zapada": "discontinuu "
       },
       "type": "feature"
     },
@@ -2159,16 +2183,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "aer cetos",
         "icon": "11",
         "nebulozitate": "indisponibil",
         "nume": "PADES (APA NEAGRA)",
-        "presiunetext": "978.0 mb, in scadere",
+        "presiunetext": "974.7 mb, stationara",
         "tempapa": "indisponibil",
-        "tempe": "-7.1",
-        "umezeala": 93,
-        "vant": "0.1 m/s, directia : S",
+        "tempe": "0.3",
+        "umezeala": 97,
+        "vant": "1.6 m/s, directia : ENE",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -2183,17 +2207,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "indisponibil",
-        "icon": "84",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "aversa ninsoare",
+        "icon": "83",
         "nebulozitate": "indisponibil",
         "nume": "PALTINIS",
-        "presiunetext": "842.1 mb, in scadere",
+        "presiunetext": "839.2 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-3.3",
-        "umezeala": 78,
-        "vant": "1.3 m/s, directia : SV",
-        "zapada": "7 cm la ora 02"
+        "tempe": "-2.1",
+        "umezeala": 80,
+        "vant": "1.2 m/s, directia : SSV",
+        "zapada": "7 cm la ora 20"
       },
       "type": "feature"
     },
@@ -2207,17 +2231,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
-        "icon": "84",
-        "nebulozitate": "indisponibil",
+        "icon": "5",
+        "nebulozitate": "cer acoperit",
         "nume": "PARANG",
-        "presiunetext": "832.6 mb, variabila",
+        "presiunetext": "830.5 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-4.3",
+        "tempe": "-4.1",
         "umezeala": 96,
-        "vant": "2.3 m/s, directia : NE",
-        "zapada": "2 cm la ora 02"
+        "vant": "2.3 m/s, directia : NNE",
+        "zapada": "3 cm la ora 20"
       },
       "type": "feature"
     },
@@ -2231,16 +2255,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "aer cetos",
         "icon": "11",
         "nebulozitate": "indisponibil",
         "nume": "PATARLAGELE",
-        "presiunetext": "973.5 mb, in scadere",
+        "presiunetext": "969.6 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "-7.4",
-        "umezeala": 94,
-        "vant": "0.3 m/s, directia : SSV",
+        "tempe": "-0.6",
+        "umezeala": 88,
+        "vant": "0.2 m/s, directia : VNV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -2255,17 +2279,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
-        "icon": "84",
-        "nebulozitate": "indisponibil",
+        "icon": "4",
+        "nebulozitate": "cer partial noros",
         "nume": "PENTELEU",
-        "presiunetext": "822.8 mb, in scadere",
+        "presiunetext": "819.9 mb, stationara",
         "tempapa": "indisponibil",
-        "tempe": "-5.3",
-        "umezeala": 97,
-        "vant": "4.6 m/s, directia : V",
-        "zapada": "6 cm la ora 02"
+        "tempe": "-3.9",
+        "umezeala": 99,
+        "vant": "4.8 m/s, directia : VNV",
+        "zapada": "6 cm la ora 20"
       },
       "type": "feature"
     },
@@ -2279,17 +2303,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "ceata",
-        "icon": "29",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "ploaie",
+        "icon": "18",
         "nebulozitate": "indisponibil",
         "nume": "PETROSANI",
-        "presiunetext": "937.1 mb, variabila",
+        "presiunetext": "934.0 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-2.1",
-        "umezeala": 97,
-        "vant": "0.5 m/s, directia : SV",
-        "zapada": "1 cm la ora 02"
+        "tempe": "0.6",
+        "umezeala": 96,
+        "vant": "1.2 m/s, directia : NNV",
+        "zapada": "indisponibil"
       },
       "type": "feature"
     },
@@ -2303,16 +2327,16 @@
         "zoom": 2
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "PIATRA NEAMT",
-        "presiunetext": "962.2 mb, in scadere",
+        "presiunetext": "958.3 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "-1.6",
-        "umezeala": 85,
-        "vant": "2.0 m/s, directia : SSE",
+        "tempe": "2.9",
+        "umezeala": 72,
+        "vant": "1.1 m/s, directia : SE",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -2327,16 +2351,16 @@
         "zoom": 1
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "aer cetos",
         "icon": "11",
-        "nebulozitate": "cer senin",
+        "nebulozitate": "cer acoperit",
         "nume": "PITESTI",
-        "presiunetext": "969.9 mb, variabila",
+        "presiunetext": "966.7 mb, in scadere",
         "tempapa": "indisponibil",
-        "tempe": "-4.4",
-        "umezeala": 89,
-        "vant": "2.5 m/s, directia : NNV",
+        "tempe": "2.8",
+        "umezeala": 87,
+        "vant": "0.8 m/s, directia : V",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -2351,16 +2375,16 @@
         "zoom": 1
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "PLOIESTI",
-        "presiunetext": "987.3 mb, in scadere",
+        "presiunetext": "983.4 mb, stationara",
         "tempapa": "indisponibil",
-        "tempe": "-7.4",
-        "umezeala": 93,
-        "vant": "1.2 m/s, directia : V",
+        "tempe": "1.6",
+        "umezeala": 86,
+        "vant": "0.6 m/s, directia : VSV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -2375,17 +2399,17 @@
         "zoom": 2
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "indisponibil",
-        "icon": "84",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "aversa ninsoare",
+        "icon": "83",
         "nebulozitate": "indisponibil",
         "nume": "POIANA STAMPEI",
-        "presiunetext": " mb, ",
+        "presiunetext": "894.5 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "indisponibil",
-        "umezeala": "indisponibil",
-        "vant": "indisponibil",
-        "zapada": "3 cm la ora 02"
+        "tempe": "0.0",
+        "umezeala": 99,
+        "vant": "4.3 m/s, directia : VSV",
+        "zapada": "6 cm la ora 20"
       },
       "type": "feature"
     },
@@ -2399,16 +2423,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "indisponibil",
-        "icon": "84",
-        "nebulozitate": "indisponibil",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "ceata",
+        "icon": "29",
+        "nebulozitate": "cer acoperit",
         "nume": "POLOVRAGI",
-        "presiunetext": "945.4 mb, variabila",
+        "presiunetext": "942.2 mb, stationara",
         "tempapa": "indisponibil",
-        "tempe": "-6.0",
-        "umezeala": 91,
-        "vant": "0.9 m/s, directia : V",
+        "tempe": "0.3",
+        "umezeala": 99,
+        "vant": "0.3 m/s, directia : ENE",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -2423,17 +2447,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "indisponibil",
-        "icon": "84",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "aversa ninsoare",
+        "icon": "83",
         "nebulozitate": "indisponibil",
         "nume": "PREDEAL",
-        "presiunetext": "881.5 mb, variabila",
+        "presiunetext": "878.3 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "-4.4",
-        "umezeala": 100,
-        "vant": "0.8 m/s, directia : SE",
-        "zapada": "indisponibil"
+        "tempe": "-0.7",
+        "umezeala": 94,
+        "vant": "0.7 m/s, directia : N",
+        "zapada": "3 cm la ora 20"
       },
       "type": "feature"
     },
@@ -2447,17 +2471,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "RADAUTI",
-        "presiunetext": "956.7 mb, variabila",
+        "presiunetext": "956.0 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "3.3",
-        "umezeala": 59,
-        "vant": "1.9 m/s, directia : SV",
-        "zapada": "1 cm la ora 02"
+        "tempe": "0.7",
+        "umezeala": 85,
+        "vant": "5.4 m/s, directia : NV",
+        "zapada": "indisponibil"
       },
       "type": "feature"
     },
@@ -2471,16 +2495,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "RAMNICU SARAT",
-        "presiunetext": "988.7 mb, in scadere",
+        "presiunetext": "984.0 mb, in scadere",
         "tempapa": "indisponibil",
-        "tempe": "-2.0",
-        "umezeala": 88,
-        "vant": "2.6 m/s, directia : VNV",
+        "tempe": "5.0",
+        "umezeala": 69,
+        "vant": "6.2 m/s, directia : VSV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -2495,16 +2519,16 @@
         "zoom": 1
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "indisponibil",
-        "icon": "2",
-        "nebulozitate": "cer senin",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "aer cetos",
+        "icon": "11",
+        "nebulozitate": "cer acoperit",
         "nume": "RAMNICU VALCEA",
-        "presiunetext": "980.7 mb, variabila",
+        "presiunetext": "977.0 mb, stationara",
         "tempapa": "indisponibil",
-        "tempe": "-5.0",
-        "umezeala": 86,
-        "vant": "2.0 m/s, directia : N",
+        "tempe": "1.9",
+        "umezeala": 84,
+        "vant": "0.9 m/s, directia : N",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -2519,16 +2543,16 @@
         "zoom": 1
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "RESITA",
-        "presiunetext": "973.8 mb, in scadere",
+        "presiunetext": "974.2 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "4.5",
-        "umezeala": 75,
-        "vant": "4.4 m/s, directia : S",
+        "tempe": "3.2",
+        "umezeala": 94,
+        "vant": "0.8 m/s, directia : V",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -2543,16 +2567,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "indisponibil",
-        "icon": "84",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "aer cetos",
+        "icon": "11",
         "nebulozitate": "indisponibil",
         "nume": "ROMAN",
-        "presiunetext": "979.1 mb, in scadere",
+        "presiunetext": "974.8 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-2.3",
-        "umezeala": 91,
-        "vant": "2.8 m/s, directia : SSV",
+        "tempe": "1.1",
+        "umezeala": 87,
+        "vant": "3.7 m/s, directia : SSV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -2567,17 +2591,17 @@
         "zoom": 2
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "ceata",
-        "icon": "29",
-        "nebulozitate": "indisponibil",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "ceata cu depunere de chiciura",
+        "icon": "34",
+        "nebulozitate": "cer invizibil",
         "nume": "ROSIA MONTANA",
-        "presiunetext": "869.3 mb, variabila",
+        "presiunetext": "867.0 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-2.2",
-        "umezeala": 96,
-        "vant": "2.8 m/s, directia : S",
-        "zapada": "2 cm la ora 02"
+        "tempe": "-3.3",
+        "umezeala": 95,
+        "vant": "6.8 m/s, directia : SV",
+        "zapada": "8 cm la ora 20"
       },
       "type": "feature"
     },
@@ -2591,16 +2615,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
-        "icon": "2",
-        "nebulozitate": "cer senin",
+        "icon": "5",
+        "nebulozitate": "cer acoperit",
         "nume": "ROSIORII DE VEDE",
-        "presiunetext": "997.1 mb, variabila",
+        "presiunetext": "993.6 mb, stationara",
         "tempapa": "indisponibil",
-        "tempe": "-0.9",
-        "umezeala": 96,
-        "vant": "2.0 m/s, directia : V",
+        "tempe": "2.2",
+        "umezeala": 94,
+        "vant": "1.5 m/s, directia : VSV",
         "zapada": "discontinuu "
       },
       "type": "feature"
@@ -2615,16 +2639,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "SACUIENI",
-        "presiunetext": "987.9 mb, variabila",
+        "presiunetext": "991.1 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "3.7",
-        "umezeala": 88,
-        "vant": "8.7 m/s, directia : S",
+        "tempe": "2.1",
+        "umezeala": 85,
+        "vant": "0.6 m/s, directia : S",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -2639,16 +2663,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "SANNICOLAU MARE",
-        "presiunetext": "994.6 mb, in scadere",
+        "presiunetext": "998.4 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "2.9",
-        "umezeala": 94,
-        "vant": "4.9 m/s, directia : S",
+        "tempe": "1.4",
+        "umezeala": 78,
+        "vant": "3.7 m/s, directia : VNV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -2663,17 +2687,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "SARMASU",
-        "presiunetext": "959.6 mb, variabila",
+        "presiunetext": "957.1 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-0.1",
-        "umezeala": 94,
-        "vant": "3.0 m/s, directia : SE",
-        "zapada": "1 cm la ora 02"
+        "tempe": "2.6",
+        "umezeala": 89,
+        "vant": "3.0 m/s, directia : VNV",
+        "zapada": "indisponibil"
       },
       "type": "feature"
     },
@@ -2687,17 +2711,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
-        "icon": "5",
-        "nebulozitate": "cer acoperit",
+        "icon": "84",
+        "nebulozitate": "indisponibil",
         "nume": "SATU MARE",
-        "presiunetext": "989.3 mb, variabila",
+        "presiunetext": "989.6 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "1.0",
-        "umezeala": 92,
-        "vant": "2.5 m/s, directia : ESE",
-        "zapada": "2 cm la ora 02"
+        "tempe": "1.5",
+        "umezeala": 83,
+        "vant": "3.5 m/s, directia : NV",
+        "zapada": "indisponibil"
       },
       "type": "feature"
     },
@@ -2711,16 +2735,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "indisponibil",
-        "icon": "84",
-        "nebulozitate": "indisponibil",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "ploaie",
+        "icon": "18",
+        "nebulozitate": "cer acoperit",
         "nume": "SEBES (ALBA)",
-        "presiunetext": "975.3 mb, in scadere",
+        "presiunetext": "972.6 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "0.0",
-        "umezeala": 95,
-        "vant": "2.4 m/s, directia : V",
+        "tempe": "3.8",
+        "umezeala": 89,
+        "vant": "5.0 m/s, directia : V",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -2735,17 +2759,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "indisponibil",
-        "icon": "84",
-        "nebulozitate": "indisponibil",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "ceata cu depunere de chiciura",
+        "icon": "34",
+        "nebulozitate": "cer invizibil",
         "nume": "SEMENIC",
-        "presiunetext": "845.7 mb, variabila",
+        "presiunetext": "844.4 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-4.1",
-        "umezeala": 96,
-        "vant": "8.0 m/s, directia : S",
-        "zapada": "17 cm la ora 02"
+        "tempe": "-3.8",
+        "umezeala": 98,
+        "vant": "5.3 m/s, directia : VNV",
+        "zapada": "25 cm la ora 20"
       },
       "type": "feature"
     },
@@ -2759,16 +2783,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "SFANTU GHEORGHE (DELTA)",
-        "presiunetext": "1009.3 mb, in scadere",
+        "presiunetext": "1006.4 mb, in scadere",
         "tempapa": "indisponibil",
-        "tempe": "2.4",
-        "umezeala": 95,
-        "vant": "2.6 m/s, directia : SV",
+        "tempe": "7.3",
+        "umezeala": 90,
+        "vant": "4.3 m/s, directia : S",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -2783,17 +2807,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "lapovita",
+        "icon": "18",
         "nebulozitate": "indisponibil",
         "nume": "SFANTU GHEORGHE (MUNTE)",
-        "presiunetext": "946.5 mb, variabila",
+        "presiunetext": "942.4 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "-1.4",
-        "umezeala": 94,
-        "vant": "1.2 m/s, directia : NV",
-        "zapada": "3 cm la ora 02"
+        "tempe": "-0.1",
+        "umezeala": 93,
+        "vant": "0.5 m/s, directia : NNE",
+        "zapada": "3 cm la ora 20"
       },
       "type": "feature"
     },
@@ -2807,16 +2831,16 @@
         "zoom": 1
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "SIBIU",
-        "presiunetext": "953.2 mb, variabila",
+        "presiunetext": "950.3 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-2.6",
-        "umezeala": 96,
-        "vant": "0.4 m/s, directia : NNV",
+        "tempe": "2.7",
+        "umezeala": 85,
+        "vant": "1.2 m/s, directia : ENE",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -2831,17 +2855,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "ninsoare",
-        "icon": "43",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "aversa ploaie",
+        "icon": "49",
         "nebulozitate": "indisponibil",
         "nume": "SIGHETUL MARMATIEI",
-        "presiunetext": "972.0 mb, variabila",
+        "presiunetext": "970.0 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "1.3",
-        "umezeala": 80,
-        "vant": "3.2 m/s, directia : SSE",
-        "zapada": "2 cm la ora 02"
+        "tempe": "2.4",
+        "umezeala": 89,
+        "vant": "3.7 m/s, directia : VNV",
+        "zapada": "indisponibil"
       },
       "type": "feature"
     },
@@ -2855,17 +2879,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
-        "icon": "2",
-        "nebulozitate": "cer senin",
+        "icon": "4",
+        "nebulozitate": "cer partial noros",
         "nume": "SINAIA 1500",
-        "presiunetext": "835.8 mb, in scadere",
+        "presiunetext": "832.7 mb, stationara",
         "tempapa": "indisponibil",
-        "tempe": "-3.0",
-        "umezeala": 79,
-        "vant": "1.0 m/s, directia : VNV",
-        "zapada": "3 cm la ora 02"
+        "tempe": "-2.2",
+        "umezeala": 89,
+        "vant": "0.7 m/s, directia : NV",
+        "zapada": "3 cm la ora 20"
       },
       "type": "feature"
     },
@@ -2879,17 +2903,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "SIRIA",
-        "presiunetext": "947.5 mb, variabila",
+        "presiunetext": "950.6 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "2.7",
-        "umezeala": 95,
-        "vant": "16.1 m/s, directia : SSE",
-        "zapada": "6 cm la ora 02"
+        "tempe": "-0.1",
+        "umezeala": 93,
+        "vant": "3.8 m/s, directia : NV",
+        "zapada": "indisponibil"
       },
       "type": "feature"
     },
@@ -2903,16 +2927,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
-        "nebulozitate": "cer partial noros",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "burnita",
+        "icon": "17",
+        "nebulozitate": "cer acoperit",
         "nume": "SLATINA",
-        "presiunetext": "988.7 mb, in scadere",
+        "presiunetext": "985.3 mb, stationara",
         "tempapa": "indisponibil",
-        "tempe": "-3.8",
-        "umezeala": 96,
-        "vant": "1.3 m/s, directia : NNE",
+        "tempe": "1.6",
+        "umezeala": 94,
+        "vant": "0.7 m/s, directia : VSV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -2927,16 +2951,16 @@
         "zoom": 2
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
-        "nebulozitate": "cer senin",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "5",
+        "nebulozitate": "cer acoperit",
         "nume": "SLOBOZIA",
-        "presiunetext": "1003.2 mb, variabila",
+        "presiunetext": "999.6 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-3.2",
-        "umezeala": 96,
-        "vant": "2.8 m/s, directia : SSV",
+        "tempe": "2.6",
+        "umezeala": 87,
+        "vant": "4.0 m/s, directia : SV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -2951,17 +2975,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "indisponibil",
-        "icon": "84",
-        "nebulozitate": "indisponibil",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "ceata",
+        "icon": "29",
+        "nebulozitate": "cer invizibil",
         "nume": "STANA DE VALE",
-        "presiunetext": "877.4 mb, variabila",
+        "presiunetext": "876.6 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-1.0",
-        "umezeala": 96,
-        "vant": "0.4 m/s, directia : N",
-        "zapada": "13 cm la ora 02"
+        "tempe": "-3.8",
+        "umezeala": 98,
+        "vant": "0.7 m/s, directia : N",
+        "zapada": "31 cm la ora 20"
       },
       "type": "feature"
     },
@@ -2975,16 +2999,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "STEFANESTI STANCA",
-        "presiunetext": "991.4 mb, in scadere",
+        "presiunetext": "987.0 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "-0.9",
+        "tempe": "2.6",
         "umezeala": 83,
-        "vant": "4.1 m/s, directia : SE",
+        "vant": "3.1 m/s, directia : SE",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -2999,16 +3023,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "STEI (PETRU GROZA)",
-        "presiunetext": "972.5 mb, in scadere",
+        "presiunetext": "972.4 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "1.9",
-        "umezeala": 92,
-        "vant": "4.2 m/s, directia : SSE",
+        "tempe": "2.3",
+        "umezeala": 79,
+        "vant": "1.6 m/s, directia : N",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -3023,16 +3047,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "aversa ploaie",
+        "icon": "49",
         "nebulozitate": "indisponibil",
         "nume": "STOLNICI",
-        "presiunetext": "983.9 mb, variabila",
+        "presiunetext": "980.7 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-5.6",
-        "umezeala": 93,
-        "vant": "2.4 m/s, directia : NNV",
+        "tempe": "1.7",
+        "umezeala": 98,
+        "vant": "1.0 m/s, directia : S",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -3047,16 +3071,16 @@
         "zoom": 1
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
-        "icon": "84",
-        "nebulozitate": "indisponibil",
+        "icon": "5",
+        "nebulozitate": "cer acoperit",
         "nume": "SUCEAVA",
-        "presiunetext": "959.9 mb, variabila",
+        "presiunetext": "958.1 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-2.3",
-        "umezeala": 84,
-        "vant": "2.4 m/s, directia : SSV",
+        "tempe": "1.4",
+        "umezeala": 83,
+        "vant": "7.0 m/s, directia : NV",
         "zapada": "discontinuu "
       },
       "type": "feature"
@@ -3071,16 +3095,16 @@
         "zoom": 1
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
-        "icon": "2",
-        "nebulozitate": "cer senin",
+        "icon": "84",
+        "nebulozitate": "indisponibil",
         "nume": "SULINA",
-        "presiunetext": "1007.6 mb, in scadere",
+        "presiunetext": "1004.6 mb, in scadere",
         "tempapa": "indisponibil",
-        "tempe": "1.9",
-        "umezeala": 96,
-        "vant": "5.3 m/s, directia : SV",
+        "tempe": "7.4",
+        "umezeala": 88,
+        "vant": "10.6 m/s, directia : S",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -3095,17 +3119,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "SUPURU DE JOS",
-        "presiunetext": "985.2 mb, variabila",
+        "presiunetext": "986.1 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "0.8",
-        "umezeala": 87,
-        "vant": "5.4 m/s, directia : SE",
-        "zapada": "4 cm la ora 02"
+        "tempe": "2.1",
+        "umezeala": 79,
+        "vant": "5.5 m/s, directia : V",
+        "zapada": "indisponibil"
       },
       "type": "feature"
     },
@@ -3119,17 +3143,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "indisponibil",
-        "icon": "84",
-        "nebulozitate": "indisponibil",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "transport de zapada",
+        "icon": "33",
+        "nebulozitate": "cer acoperit",
         "nume": "TARCU",
-        "presiunetext": "768.9 mb, in scadere",
+        "presiunetext": "766.3 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-7.4",
-        "umezeala": 93,
-        "vant": "7.1 m/s, directia : NV",
-        "zapada": "27 cm la ora 02"
+        "tempe": "-8.9",
+        "umezeala": 92,
+        "vant": "10.4 m/s, directia : NV",
+        "zapada": "32 cm la ora 20"
       },
       "type": "feature"
     },
@@ -3143,16 +3167,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
-        "icon": "2",
-        "nebulozitate": "cer senin",
+        "icon": "5",
+        "nebulozitate": "cer acoperit",
         "nume": "TARGOVISTE",
-        "presiunetext": "972.9 mb, variabila",
+        "presiunetext": "969.4 mb, in scadere",
         "tempapa": "indisponibil",
-        "tempe": "-4.5",
-        "umezeala": 88,
-        "vant": "2.6 m/s, directia : NNV",
+        "tempe": "2.5",
+        "umezeala": 82,
+        "vant": "1.2 m/s, directia : VSV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -3167,16 +3191,16 @@
         "zoom": 2
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
-        "nebulozitate": "indisponibil",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "ploaie",
+        "icon": "18",
+        "nebulozitate": "cer acoperit",
         "nume": "TARGU JIU",
-        "presiunetext": "984.6 mb, variabila",
+        "presiunetext": "981.3 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-5.6",
-        "umezeala": 93,
-        "vant": "0.8 m/s, directia : N",
+        "tempe": "0.8",
+        "umezeala": 96,
+        "vant": "1.2 m/s, directia : SSV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -3191,17 +3215,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "ploaie",
-        "icon": "18",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "TARGU LAPUS",
-        "presiunetext": "962.8 mb, variabila",
+        "presiunetext": "960.5 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-1.0",
-        "umezeala": 96,
-        "vant": "0.3 m/s, directia : SV",
-        "zapada": "6 cm la ora 02"
+        "tempe": "1.4",
+        "umezeala": 94,
+        "vant": "4.1 m/s, directia : V",
+        "zapada": "8 cm la ora 20"
       },
       "type": "feature"
     },
@@ -3215,16 +3239,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "aversa ploaie",
+        "icon": "49",
         "nebulozitate": "indisponibil",
         "nume": "TARGU LOGRESTI",
-        "presiunetext": "977.5 mb, in scadere",
+        "presiunetext": "974.2 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "-7.2",
-        "umezeala": 95,
-        "vant": "0.5 m/s, directia : NE",
+        "tempe": "1.3",
+        "umezeala": 100,
+        "vant": "0.4 m/s, directia : V",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -3239,17 +3263,17 @@
         "zoom": 1
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
-        "icon": "84",
-        "nebulozitate": "indisponibil",
+        "icon": "5",
+        "nebulozitate": "cer acoperit",
         "nume": "TARGU MURES",
-        "presiunetext": "970.6 mb, variabila",
+        "presiunetext": "967.3 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "0.5",
-        "umezeala": 86,
-        "vant": "1.8 m/s, directia : E",
-        "zapada": "discontinuu "
+        "tempe": "3.4",
+        "umezeala": 91,
+        "vant": "1.3 m/s, directia : SSV",
+        "zapada": "indisponibil"
       },
       "type": "feature"
     },
@@ -3263,17 +3287,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "TARGU NEAMT",
-        "presiunetext": "958.6 mb, variabila",
+        "presiunetext": "955.3 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "-1.0",
-        "umezeala": 81,
-        "vant": "1.4 m/s, directia : SSV",
-        "zapada": "1 cm la ora 02"
+        "tempe": "3.9",
+        "umezeala": 72,
+        "vant": "1.7 m/s, directia : VSV",
+        "zapada": "indisponibil"
       },
       "type": "feature"
     },
@@ -3287,16 +3311,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "TARGU OCNA",
-        "presiunetext": "977.7 mb, in scadere",
+        "presiunetext": "972.8 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "1.0",
-        "umezeala": 79,
-        "vant": "1.5 m/s, directia : N",
+        "tempe": "4.7",
+        "umezeala": 73,
+        "vant": "2.6 m/s, directia : SV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -3311,17 +3335,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "ploaie",
+        "icon": "18",
         "nebulozitate": "indisponibil",
         "nume": "TARGU SECUIESC",
-        "presiunetext": "941.0 mb, in scadere",
+        "presiunetext": "936.9 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "-0.7",
-        "umezeala": 94,
-        "vant": "2.8 m/s, directia : SSV",
-        "zapada": "1 cm la ora 02"
+        "tempe": "0.6",
+        "umezeala": 92,
+        "vant": "4.1 m/s, directia : S",
+        "zapada": "1 cm la ora 20"
       },
       "type": "feature"
     },
@@ -3335,17 +3359,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "indisponibil",
-        "icon": "84",
-        "nebulozitate": "indisponibil",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "ploaie",
+        "icon": "18",
+        "nebulozitate": "cer acoperit",
         "nume": "TARNAVENI (BOBOHALMA)",
-        "presiunetext": "944.2 mb, in scadere",
+        "presiunetext": "941.3 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "0.5",
-        "umezeala": 94,
-        "vant": "4.1 m/s, directia : SSV",
-        "zapada": "discontinuu "
+        "tempe": "2.4",
+        "umezeala": 100,
+        "vant": "9.4 m/s, directia : SV",
+        "zapada": "indisponibil"
       },
       "type": "feature"
     },
@@ -3359,16 +3383,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "TEBEA",
-        "presiunetext": "975.2 mb, in scadere",
+        "presiunetext": "973.5 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "0.4",
-        "umezeala": 99,
-        "vant": "1.4 m/s, directia : E",
+        "tempe": "2.1",
+        "umezeala": 86,
+        "vant": "2.5 m/s, directia : V",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -3383,16 +3407,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "TECUCI",
-        "presiunetext": "1000.5 mb, in scadere",
+        "presiunetext": "995.7 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-4.2",
-        "umezeala": 96,
-        "vant": "1.6 m/s, directia : ESE",
+        "tempe": "3.1",
+        "umezeala": 84,
+        "vant": "2.1 m/s, directia : SSE",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -3407,16 +3431,16 @@
         "zoom": 1
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "5",
         "nebulozitate": "cer acoperit",
         "nume": "TIMISOARA",
-        "presiunetext": "995.2 mb, variabila",
+        "presiunetext": "997.4 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "3.5",
-        "umezeala": 91,
-        "vant": "2.6 m/s, directia : SSE",
+        "tempe": "3.0",
+        "umezeala": 70,
+        "vant": "2.6 m/s, directia : VNV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -3431,16 +3455,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "TITU",
-        "presiunetext": "990.3 mb, variabila",
+        "presiunetext": "986.9 mb, in scadere",
         "tempapa": "indisponibil",
-        "tempe": "-4.6",
-        "umezeala": 95,
-        "vant": "1.2 m/s, directia : VNV",
+        "tempe": "2.5",
+        "umezeala": 92,
+        "vant": "1.9 m/s, directia : VSV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -3455,17 +3479,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "indisponibil",
+        "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "TOPLITA",
-        "presiunetext": "926.3 mb, in scadere",
+        "presiunetext": "922.2 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-2.6",
-        "umezeala": 95,
-        "vant": "0.9 m/s, directia : V",
-        "zapada": "indisponibil"
+        "tempe": "0.2",
+        "umezeala": 98,
+        "vant": "0.4 m/s, directia : SV",
+        "zapada": "1 cm la ora 20"
       },
       "type": "feature"
     },
@@ -3479,16 +3503,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
-        "icon": "2",
-        "nebulozitate": "cer senin",
+        "icon": "4",
+        "nebulozitate": "cer partial noros",
         "nume": "TULCEA",
-        "presiunetext": "1008.3 mb, in scadere",
+        "presiunetext": "1005.0 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-1.3",
-        "umezeala": 91,
-        "vant": "1.4 m/s, directia : E",
+        "tempe": "6.1",
+        "umezeala": 72,
+        "vant": "4.8 m/s, directia : S",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -3503,16 +3527,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "TURDA",
-        "presiunetext": "955.7 mb, variabila",
+        "presiunetext": "953.6 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-2.5",
-        "umezeala": 98,
-        "vant": "0.7 m/s, directia : SSE",
+        "tempe": "2.9",
+        "umezeala": 73,
+        "vant": "5.2 m/s, directia : NNV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -3527,17 +3551,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
-        "icon": "84",
-        "nebulozitate": "indisponibil",
+        "icon": "5",
+        "nebulozitate": "cer acoperit",
         "nume": "TURNU MAGURELE",
-        "presiunetext": "1006.2 mb, variabila",
+        "presiunetext": "1002.5 mb, in scadere",
         "tempapa": "indisponibil",
-        "tempe": "-2.4",
+        "tempe": "2.0",
         "umezeala": 96,
-        "vant": "0.9 m/s, directia : N",
-        "zapada": "2 cm la ora 02"
+        "vant": "0.3 m/s, directia : ESE",
+        "zapada": "1 cm la ora 20"
       },
       "type": "feature"
     },
@@ -3551,16 +3575,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "URZICENI",
-        "presiunetext": "1002.0 mb, variabila",
+        "presiunetext": "998.1 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-2.8",
-        "umezeala": 96,
-        "vant": "1.9 m/s, directia : VSV",
+        "tempe": "4.2",
+        "umezeala": 78,
+        "vant": "2.1 m/s, directia : SV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -3575,17 +3599,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "indisponibil",
-        "icon": "84",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "aer cetos",
+        "icon": "11",
         "nebulozitate": "indisponibil",
         "nume": "VARADIA DE MURES",
-        "presiunetext": "989.2 mb, variabila",
+        "presiunetext": "989.1 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "0.2",
-        "umezeala": 100,
-        "vant": "1.2 m/s, directia : ESE",
-        "zapada": "1 cm la ora 02"
+        "tempe": "0.7",
+        "umezeala": 99,
+        "vant": "0.6 m/s, directia : N",
+        "zapada": "indisponibil"
       },
       "type": "feature"
     },
@@ -3599,17 +3623,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "ceata",
-        "icon": "29",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "ninsoare",
+        "icon": "42",
         "nebulozitate": "cer invizibil",
         "nume": "VARFUL OMU",
-        "presiunetext": "736.3 mb, in scadere",
+        "presiunetext": "734.3 mb, in scadere",
         "tempapa": "indisponibil",
-        "tempe": "-9.9",
-        "umezeala": 90,
-        "vant": "4.4 m/s, directia : V",
-        "zapada": "40 cm la ora 02"
+        "tempe": "-7.1",
+        "umezeala": 93,
+        "vant": "7.5 m/s, directia : NV",
+        "zapada": "40 cm la ora 20"
       },
       "type": "feature"
     },
@@ -3623,16 +3647,16 @@
         "zoom": 1
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "aer cetos",
-        "icon": "11",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "aversa ploaie",
+        "icon": "49",
         "nebulozitate": "indisponibil",
         "nume": "VASLUI",
-        "presiunetext": "992.4 mb, in scadere",
+        "presiunetext": "988.1 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "-1.7",
-        "umezeala": 84,
-        "vant": "3.1 m/s, directia : ESE",
+        "tempe": "3.3",
+        "umezeala": 81,
+        "vant": "3.0 m/s, directia : SSE",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -3647,16 +3671,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "ceata",
-        "icon": "29",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "aversa ploaie",
+        "icon": "49",
         "nebulozitate": "indisponibil",
         "nume": "VIDELE",
-        "presiunetext": "996.7 mb, variabila",
+        "presiunetext": "993.2 mb, in scadere",
         "tempapa": "indisponibil",
-        "tempe": "-2.2",
-        "umezeala": 99,
-        "vant": "1.9 m/s, directia : V",
+        "tempe": "3.1",
+        "umezeala": 89,
+        "vant": "1.3 m/s, directia : VSV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -3671,17 +3695,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "indisponibil",
-        "icon": "84",
-        "nebulozitate": "indisponibil",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "ceata cu depunere de chiciura",
+        "icon": "34",
+        "nebulozitate": "cer invizibil",
         "nume": "VLADEASA 1800",
-        "presiunetext": "797.7 mb, variabila",
+        "presiunetext": "797.6 mb, variabila",
         "tempapa": "indisponibil",
-        "tempe": "-5.0",
-        "umezeala": 96,
-        "vant": "25.0 m/s, directia : SSV",
-        "zapada": "9 cm la ora 02"
+        "tempe": "-8.3",
+        "umezeala": 92,
+        "vant": "13.6 m/s, directia : VSV",
+        "zapada": "12 cm la ora 20"
       },
       "type": "feature"
     },
@@ -3695,17 +3719,17 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "aer cetos",
         "icon": "11",
         "nebulozitate": "indisponibil",
         "nume": "VOINEASA",
-        "presiunetext": "941.2 mb, in scadere",
+        "presiunetext": "937.9 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "-7.7",
-        "umezeala": 93,
-        "vant": "0.5 m/s, directia : NNV",
-        "zapada": "1 cm la ora 02"
+        "tempe": "-1.1",
+        "umezeala": 92,
+        "vant": "0.4 m/s, directia : E",
+        "zapada": "1 cm la ora 20"
       },
       "type": "feature"
     },
@@ -3719,16 +3743,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "ZALAU",
-        "presiunetext": "969.3 mb, variabila",
+        "presiunetext": "969.8 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "1.0",
-        "umezeala": 79,
-        "vant": "2.9 m/s, directia : SSE",
+        "tempe": "1.9",
+        "umezeala": 78,
+        "vant": "2.3 m/s, directia : V",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -3743,16 +3767,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
-        "fenomen_e": "indisponibil",
-        "icon": "84",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
+        "fenomen_e": "aversa ploaie",
+        "icon": "49",
         "nebulozitate": "indisponibil",
         "nume": "ZIMNICEA",
-        "presiunetext": "1005.7 mb, variabila",
+        "presiunetext": "1002.1 mb, in crestere",
         "tempapa": "indisponibil",
-        "tempe": "-1.4",
-        "umezeala": 97,
-        "vant": "0.2 m/s, directia : VNV",
+        "tempe": "3.7",
+        "umezeala": 88,
+        "vant": "0.6 m/s, directia : SSE",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -3767,16 +3791,16 @@
         "zoom": 2
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "CONSTANTA - dig",
-        "presiunetext": "1009.5 mb, in scadere",
+        "presiunetext": "1005.9 mb, in scadere",
         "tempapa": "indisponibil",
-        "tempe": "2.5",
-        "umezeala": 80,
-        "vant": "1.9 m/s, directia : SV",
+        "tempe": "7.0",
+        "umezeala": 73,
+        "vant": "4.0 m/s, directia : S",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -3791,16 +3815,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "HOREZU 1550",
-        "presiunetext": "831.8 mb, in scadere",
+        "presiunetext": "829.0 mb, stationara",
         "tempapa": "indisponibil",
-        "tempe": "-5.3",
-        "umezeala": 80,
-        "vant": "0.4 m/s, directia : V",
+        "tempe": "-2.6",
+        "umezeala": 84,
+        "vant": "2.0 m/s, directia : NNV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -3815,16 +3839,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "STRAJA",
-        "presiunetext": "821.6 mb, variabila",
+        "presiunetext": "818.4 mb, in scadere",
         "tempapa": "indisponibil",
-        "tempe": "-4.5",
-        "umezeala": 85,
-        "vant": "3.2 m/s, directia : N",
+        "tempe": "-5.0",
+        "umezeala": 86,
+        "vant": "8.3 m/s, directia : N",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -3839,16 +3863,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "RANCA",
-        "presiunetext": "828.9 mb, in scadere",
+        "presiunetext": "825.7 mb, in scadere",
         "tempapa": "indisponibil",
-        "tempe": "-3.2",
-        "umezeala": 63,
-        "vant": "1.9 m/s, directia : V",
+        "tempe": "-3.7",
+        "umezeala": 83,
+        "vant": "4.1 m/s, directia : NNV",
         "zapada": "indisponibil"
       },
       "type": "feature"
@@ -3863,16 +3887,16 @@
         "zoom": 0
       },
       "properties": {
-        "actualizat": "11-12-2026&nbsp;ora&nbsp;05:00",
+        "actualizat": "11-12-2026&nbsp;ora&nbsp;22:00",
         "fenomen_e": "indisponibil",
         "icon": "84",
         "nebulozitate": "indisponibil",
         "nume": "AMZACEA",
-        "presiunetext": "999.8 mb, in scadere",
+        "presiunetext": "996.4 mb, in scadere",
         "tempapa": "indisponibil",
-        "tempe": "-0.3",
-        "umezeala": 95,
-        "vant": "3.3 m/s, directia : SSV",
+        "tempe": "4.2",
+        "umezeala": 91,
+        "vant": "3.5 m/s, directia : SSV",
         "zapada": "indisponibil"
       },
       "type": "feature"
