@@ -1,17 +1,1 @@
-{
-  "avertizare": {
-    "@attributes": {
-      "catre": "Preşedinţia României, Secretariatul General al Guvernului României, Departamentul pentru Situații de Urgență, Inspectoratul General pentru Situaţii de Urgenţă, Ministerul Mediului, Apelor şi Pădurilor, Ministerul Afacerilor Interne, Ministerul Transporturilor şi Infrastructurii, Ministerul Apărării Naţionale, Ministerul Agriculturii şi Dezvoltării Rurale, C.N.A.I.R, Administraţia Naţională “Apele Române”, S.N.C.F.R , mass-media",
-      "culoare": "",
-      "dataAparitiei": "2026-12-15T10:00",
-      "dataExpirarii": "2026-12-16T18:00",
-      "fenomeneVizate": "depuneri de polei;",
-      "intervalul": "16 decembrie, ora 06 – 16 decembrie, ora 18;",
-      "mesaj": "<p align=\"center\"><span style=\"font-family: verdana, geneva; font-size: medium; color: #000000;\"><strong><span lang=\"RO\">INFORMARE METEOROLOGICĂ</span></strong></span></p>\r\n<p align=\"center\"><span style=\"font-family: verdana, geneva; font-size: small; color: #000000;\"><strong><span lang=\"RO\">Interval de valabilitate: 16 decembrie, ora 06 &ndash; 16 decembrie, ora 18<br /></span></strong><strong><span lang=\"RO\">Fenomene vizate: depuneri de polei<br /></span></strong><strong><span lang=\"RO\">Zone afectate: </span></strong><strong><span lang=\"RO\">Maramureș, nordul și estul Transilvaniei, nordul Moldovei și al Crișanei</span></strong></span></p>\r\n<p style=\"text-align: justify;\" align=\"center\"><span style=\"font-family: verdana, geneva; font-size: small; color: #000000;\">&nbsp; &nbsp; &nbsp; &Icirc;n intervalul menționat, &icirc;n Maramureș, nordul și estul Transilvaniei, &icirc;n nordul &nbsp;Moldovei și al Crișanei, temporar vor fi precipitații mixte slabe ce vor determina depuneri de polei.</span></p>\r\n<p align=\"center\"><span style=\"font-family: verdana, geneva; font-size: small; color: #000000;\"><strong><em><span lang=\"RO\">&Icirc;n funcţie de evoluţia şi intensitatea fenomenelor meteorologice, Administraţia Naţională de Meteorologie va actualiza prezentul mesaj</span></em></strong><strong><em><span lang=\"RO\">.</span></em></strong></span></p>",
-      "numeCuloare": "",
-      "numeTipMesaj": "Informare meteorologică",
-      "tipMesaj": "2",
-      "zonaAfectata": "Maramureș, nordul și estul Transilvaniei, nordul Moldovei și al Crișanei;"
-    }
-  }
-}
+"Nu exista date"
